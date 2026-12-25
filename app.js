@@ -196,7 +196,7 @@ function startGame(id){
   }
 
   if(!questions.length){
-    alert("لا توجد أسئلة في هذه اللعبة حتى الآن");
+    alert("عدد أسئلة المدود: " + (bank.madd || []).length);
     return;
   }
 
