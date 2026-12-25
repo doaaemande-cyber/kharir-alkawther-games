@@ -242,8 +242,7 @@ function startGame(id){
       ...(bank.madd || []),
       ...(bank.qalqalah || [])
     ];
-  }else{
-    questions=[...(bank[id] || [])];
+  }else{questions = id === "qalqalah" ? [...(bank.qalqalah || [])] : [...(bank[id] || [])];
   }
 
   if(!questions.length){
