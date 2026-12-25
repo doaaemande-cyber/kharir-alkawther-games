@@ -6,6 +6,8 @@ let points = Number(localStorage.getItem("ka_points") || 0);
 let played = Number(localStorage.getItem("ka_played") || 0);
 let department = "";
 let game = "";
+let awardPointsThisRun = true;
+let pointsAwardKey = "";
 let questions = [];
 let index = 0;
 let score = 0;
@@ -467,8 +469,11 @@ function showGames(id){
 }
 
 function startGame(id){
-  game=id;
   if(!registerStudent()) return;
+  game=id;
+  const studentName = localStorage.getItem("ka_student_name") || "";
+  pointsAwardKey = "ka_points_earned_" + studentName + "_" + id;
+  awardPointsThisRun = localStorage.getItem(pointsAwardKey) !== "yes";
 
   if(id==="tajweed"){
     questions=[
@@ -524,7 +529,9 @@ function showQuestion(){
       });
       if(option===correct){
   score++;
+  if(awardPointsThisRun){
   points+=10;
+}
 
   const celebrations = [
   ["🌟 ✨ ⭐ ✨ 🌟","أحسنت! إجابة رائعة!"],
@@ -564,7 +571,6 @@ $("answers").appendChild(b);
     else showResult();
   };
 }
-
 function showResult(){
   played++;
   save();
@@ -587,6 +593,9 @@ sendStudentData({
   score: score,
   total: questions.length,
   percent: percent
+  if(pointsAwardKey){
+  localStorage.setItem(pointsAwardKey, "yes");
+}
 });
 
   $("gameArea").innerHTML = `
@@ -610,6 +619,45 @@ sendStudentData({
         ${t("retry")}
       </button>
 
+function showResult(){
+  played++;
+  save();
+
+  const percent = Math.round(score / questions.length * 100);
+  const gameInfo = (games[department] || []).find(item => item[0] === game);
+  const gameTitle = gameInfo ? gameInfo[lang === "ar" ? 1 : 2] : game;
+
+  if(pointsAwardKey){
+    localStorage.setItem(pointsAwardKey, "yes");
+  }
+
+  sendStudentData({
+    name: localStorage.getItem("ka_student_name") || "",
+    event: "إكمال لعبة",
+    game: gameTitle,
+    score: score,
+    total: questions.length,
+    percent: percent
+  });
+
+  $("gameArea").innerHTML = `
+    <div class="game-card">
+      <h2>${t("result")}</h2>
+      <h3>${score} / ${questions.length}</h3>
+      <p>${percent}%</p>
+
+      <input id="learnerName" type="text"
+        placeholder="اكتب اسم المتعلم"
+        value="${escapeCertificateText(localStorage.getItem("ka_student_name") || "")}">
+
+      <button class="primary" id="certificateBtn">
+        إصدار الشهادة
+      </button>
+
+      <button class="primary" id="again">
+        ${t("retry")}
+      </button>
+
       <button class="back" id="home">
         ${t("home")}
       </button>
@@ -622,6 +670,8 @@ sendStudentData({
       alert("يرجى كتابة الاسم أولا");
       return;
     }
+
+    localStorage.setItem("ka_student_name", name);
 
     const certificateDate = new Date().toLocaleDateString(
       lang === "ar" ? "ar-EG" : "en-US"
@@ -637,26 +687,30 @@ sendStudentData({
         <h2>${escapeCertificateText(gameTitle)}</h2>
         <p>النتيجة: ${score} / ${questions.length}</p>
         <h2>${percent}%</h2>
-        
-<p>تاريخ الإنجاز: ${certificateDate}</p>
-<p>أكاديمية خرير الكوثر التعليمية</p>
-<p>د. دعاء محمود مرسي</p>
-</div>
+        <p>تاريخ الإنجاز: ${certificateDate}</p>
+        <p>أكاديمية خرير الكوثر التعليمية</p>
+        <p>د. دعاء محمود مرسي</p>
+      </div>
 
-<button class="primary" onclick="window.print()">
-  طباعة الشهادة
-</button>
+      <button class="primary" onclick="window.print()">
+        طباعة الشهادة
+      </button>
 
-<button class="back" id="backToDepartments">
-  الذهاب إلى الأقسام الرئيسية
-</button>
-`;
+      <button class="primary" id="retryGame">
+        إعادة اللعبة
+      </button>
 
-$("backToDepartments").onclick = showDepartments;
-};
+      <button class="back" id="backToDepartments">
+        الذهاب إلى الأقسام الرئيسية
+      </button>
+    `;
 
-$("again").onclick = () => startGame(game);
-$("home").onclick = showDepartments;
+    $("backToDepartments").onclick = showDepartments;
+    $("retryGame").onclick = () => startGame(game);
+  };
+
+  $("again").onclick = () => startGame(game);
+  $("home").onclick = showDepartments;
 }
 
 function escapeCertificateText(value){
