@@ -645,12 +645,11 @@ sendStudentData({
         طباعة الشهادة
       </button>
 
-      <button class="back" id="home">
-        ${t("home")}
-      </button>
-    `;
+      <button class="back" id="backToDepartments">
+  الذهاب إلى الأقسام الرئيسية
+</button>
 
-    $("home").onclick = showDepartments;
+    $("backToDepartments").onclick = showDepartments;
   };
 
   $("again").onclick = () => startGame(game);
