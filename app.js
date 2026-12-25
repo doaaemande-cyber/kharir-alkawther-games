@@ -468,6 +468,7 @@ function showGames(id){
 
 function startGame(id){
   game=id;
+  if(!registerStudent()) return;
 
   if(id==="tajweed"){
     questions=[
@@ -686,4 +687,25 @@ function sendStudentData(data) {
     },
     body: JSON.stringify(data)
   });
+}
+function registerStudent() {
+  let name = localStorage.getItem("ka_student_name");
+
+  if (!name) {
+    name = prompt("يرجى كتابة اسم الطالب أو الطالبة:");
+    if (!name || !name.trim()) {
+      alert("يجب كتابة الاسم للبدء.");
+      return false;
+    }
+
+    name = name.trim();
+    localStorage.setItem("ka_student_name", name);
+
+    sendStudentData({
+      name: name,
+      event: "دخول"
+    });
+  }
+
+  return true;
 }
