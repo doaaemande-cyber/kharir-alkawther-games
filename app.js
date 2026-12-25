@@ -20,11 +20,30 @@ const sections = [
 ];
 
 const games = {
-  quran:[["noon","أحكام النون الساكنة","Noon Sakinah Rules"],["meem","أحكام الميم الساكنة","Meem Sakinah Rules"],["madd","أحكام المدود","Madd Rules"],["qalqalah","القلقلة","Qalqalah"],["tajweed","اختبار التجويد الشامل","Tajweed Quiz"]],
-  arabic:[["grammar","تحدي النحو","Grammar Challenge"],["words","معاني الكلمات","Word Meanings"]],
-  islamic:[["belief","العقيدة","Islamic Beliefs"],["worship","العبادات","Worship"]],
-  languages:[["english","مفردات الإنجليزية","English Vocabulary"],["translation","تحدي الترجمة","Translation Challenge"]],
-  curricula:[["math","تحدي الحساب","Math Challenge"],["general","معلومات عامة","General Knowledge"]]
+  quran:[
+    ["noon","أحكام النون الساكنة","Noon Sakinah Rules"],
+    ["meem","أحكام الميم الساكنة","Meem Sakinah Rules"],
+    ["madd","أحكام المدود","Madd Rules"],
+    ["qalqalah","القلقلة","Qalqalah"],
+    ["tajweed","اختبار التجويد الشامل","Tajweed Quiz"]
+  ],
+  arabic:[
+    ["letters","الحروف الهجائية","Arabic Alphabet"],
+    ["grammar","تحدي النحو","Grammar Challenge"],
+    ["words","معاني الكلمات","Word Meanings"]
+  ],
+  islamic:[
+    ["belief","العقيدة","Islamic Beliefs"],
+    ["worship","العبادات","Worship"]
+  ],
+  languages:[
+    ["english","مفردات الإنجليزية","English Vocabulary"],
+    ["translation","تحدي الترجمة","Translation Challenge"]
+  ],
+  curricula:[
+    ["math","تحدي الحساب","Math Challenge"],
+    ["general","معلومات عامة","General Knowledge"]
+  ]
 };
 
 function q(ar,correct,wrong,en,correctEn,wrongEn){
