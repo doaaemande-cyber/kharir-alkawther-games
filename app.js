@@ -263,7 +263,6 @@ function save(){
 function shuffle(list){
   return [...list].sort(()=>Math.random()-0.5);
 }
-
 function showDepartments(){
   $("departments").classList.remove("hidden");
   $("gameArea").classList.add("hidden");
