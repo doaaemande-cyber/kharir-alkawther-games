@@ -258,38 +258,3 @@ if(document.readyState==="loading"){
 }else{
   startApp();
 }
-      <h2>${t("result")}</h2>
-      <h3>${message}</h3>
-      <p>${t("score")}: ${correctAnswers} / ${total} (${percentage}%)</p>
-      <button class="primary" id="retryBtn" type="button">${t("retry")}</button>
-      <button class="back" id="homeBtn" type="button">${t("back")}</button>
-    </div>
-  `;
-
-  $("retryBtn").addEventListener("click", () => startQuiz(currentGame));
-  $("homeBtn").addEventListener("click", backToDepartments);
-}
-
-function backToDepartments() {
-  const area = $("gameArea");
-  const sections = $("departments");
-  if (area) {
-    area.classList.add("hidden");
-    area.innerHTML = "";
-  }
-  if (sections) sections.classList.remove("hidden");
-  renderDepartments();
-}
-
-function startApp() {
-  const button = $("langBtn");
-  if (button) button.addEventListener("click", setLanguage);
-  renderDepartments();
-  updateStats();
-}
-
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", startApp);
-} else {
-  startApp();
-}
