@@ -29,6 +29,7 @@ const games = {
   ],
   arabic:[
     ["letters","الحروف الهجائية","Arabic Alphabet"],
+    ["harakat","الحركات القصيرة","Short Vowels"],
     ["grammar","تحدي النحو","Grammar Challenge"],
     ["words","معاني الكلمات","Word Meanings"]
   ],
