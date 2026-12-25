@@ -103,6 +103,23 @@ q("هل تصاحب الغنة أحكام الميم الساكنة؟","نعم",[
 q("ما مقدار الغنة في الإدغام الشفوي؟","حركتان",["حركة واحدة","ثلاث حركات","أربع حركات"],"How long is Ghunnah in Idgham Shafawi?","Two counts",["One count","Three counts","Four counts"]),
 q("ما مقدار الغنة في الإخفاء الشفوي؟","حركتان",["حركة واحدة","ثلاث حركات","أربع حركات"],"How long is Ghunnah in Ikhfa Shafawi?","Two counts",["One count","Three counts","Four counts"])
 ],
+  madd: [
+q("ما تعريف المد؟","إطالة الصوت بحرف من حروف المد",["تقليل الصوت","إخفاء الحرف","تكرار الحرف"],"What is Madd?","Lengthening the sound with a Madd letter",["Shortening the sound","Hiding the letter","Repeating the letter"]),
+q("ما حروف المد؟","الألف والواو والياء",["الباء والتاء والثاء","اللام والراء والميم","الحاء والخاء والعين"],"What are the Madd letters?","Alif, Waw and Ya",["Ba, Ta and Tha","Lam, Ra and Meem","Ha, Kha and Ain"]),
+q("كم عدد حروف المد؟","ثلاثة",["حرفان","أربعة","خمسة"],"How many Madd letters are there?","Three",["Two","Four","Five"]),
+q("ما شرط الألف المدية؟","أن يكون ما قبلها مفتوحا",["أن يكون ما قبلها مضموما","أن يكون ما قبلها مكسورا","أن تكون ساكنة فقط"],"What is the condition for Madd Alif?","The preceding letter has Fatha",["The preceding letter has Damma","The preceding letter has Kasra","It is only silent"]),
+q("ما شرط الواو المدية؟","أن يكون ما قبلها مضموما",["أن يكون ما قبلها مفتوحا","أن يكون ما قبلها مكسورا","أن تكون متحركة"],"What is the condition for Madd Waw?","The preceding letter has Damma",["The preceding letter has Fatha","The preceding letter has Kasra","It has a vowel"]),
+q("ما شرط الياء المدية؟","أن يكون ما قبلها مكسورا",["أن يكون ما قبلها مفتوحا","أن يكون ما قبلها مضموما","أن تكون متحركة"],"What is the condition for Madd Ya?","The preceding letter has Kasra",["The preceding letter has Fatha","The preceding letter has Damma","It has a vowel"]),
+q("ما مقدار المد الطبيعي؟","حركتان",["أربع حركات","ست حركات","حركة واحدة"],"How long is natural Madd?","Two counts",["Four counts","Six counts","One count"]),
+q("هل يحتاج المد الطبيعي إلى همز أو سكون؟","لا",["نعم، إلى همز","نعم، إلى سكون","إلى كليهما"],"Does natural Madd require Hamzah or Sukoon?","No",["Yes, Hamzah","Yes, Sukoon","Both"]),
+q("ما المد المتصل؟","أن يأتي الهمز بعد حرف المد في الكلمة نفسها",["أن يأتي الهمز قبل حرف المد","أن يأتي السكون بعد حرف المد","أن يأتي حرف المد في آخر الكلمة"],"What is connected Madd?","Hamzah follows the Madd letter in the same word",["Hamzah comes before the Madd letter","Sukoon follows the Madd letter","The Madd letter comes at the end"]),
+q("ما المد المنفصل؟","أن يأتي حرف المد في آخر كلمة والهمز في أول التالية",["أن يجتمعا في كلمة واحدة","أن يأتي السكون بعد المد","أن يخلو الكلام من الهمز"],"What is separated Madd?","Madd letter at the end of a word and Hamzah at the start of the next",["Both in one word","Sukoon follows Madd","No Hamzah"]),
+q("ما سبب المد اللازم؟","السكون الأصلي",["الهمز","التنوين","الشدة فقط"],"What causes obligatory Madd?","Original Sukoon",["Hamzah","Tanween","Shaddah only"]),
+q("ما مقدار المد اللازم؟","ست حركات",["حركتان","أربع حركات","ثلاث حركات"],"How long is obligatory Madd?","Six counts",["Two counts","Four counts","Three counts"]),
+q("ما سبب المد العارض للسكون؟","السكون العارض بسبب الوقف",["الهمز في أول الكلمة","التنوين","حرف مشدد"],"What causes temporary Madd due to stopping?","Temporary Sukoon caused by stopping",["Hamzah at the beginning","Tanween","A doubled letter"]),
+q("ما أوجه المد العارض للسكون؟","القصر والتوسط والإشباع",["حركتان فقط","أربع حركات فقط","ست حركات فقط"],"What are the possible lengths of Madd Arid?","Two, four or six counts",["Two only","Four only","Six only"]),
+q("ما المد البدل؟","أن تتقدم الهمزة على حرف المد",["أن يتأخر الهمز عن المد","أن يأتي السكون بعد المد","أن يأتي حرف المد بعد حرف مشدد"],"What is Madd Badal?","Hamzah comes before the Madd letter",["Hamzah comes after Madd","Sukoon follows Madd","Madd follows a doubled letter"])
+],
 };
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختاري لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
