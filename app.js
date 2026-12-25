@@ -569,3 +569,33 @@ function showResult() {
 
   area.innerHTML = `
     <div class="game-card">
+    
+function backToDepartments() {
+  const area = document.getElementById("gameArea");
+  const sections = document.getElementById("departments");
+
+  if (area) {
+    area.classList.add("hidden");
+    area.innerHTML = "";
+  }
+
+  if (sections) sections.classList.remove("hidden");
+}
+
+function startApp() {
+  renderDepartments();
+
+  const langButton = document.getElementById("langBtn");
+  if (langButton) {
+    langButton.addEventListener("click", setLanguage);
+  }
+
+  updateStats();
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", startApp);
+} else {
+  startApp();
+}
+
