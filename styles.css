@@ -96,6 +96,11 @@ main{max-width:1080px;margin:auto;padding:28px 20px 55px}.hero{background:linear
   margin: 12px 0;
 }
 
+@page {
+  size: A4 landscape;
+  margin: 10mm;
+}
+
 @media print {
   body * {
     visibility: hidden;
@@ -110,11 +115,21 @@ main{max-width:1080px;margin:auto;padding:28px 20px 55px}.hero{background:linear
     position: absolute;
     top: 0;
     left: 0;
-    width: 90%;
+    width: 277mm;
+    height: 190mm;
     max-width: none;
     margin: 0;
+    padding: 25px;
+    box-sizing: border-box;
+    border: 8px double #c6a044;
+    outline: 2px solid #17345c;
+    outline-offset: -15px;
     box-shadow: none;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
+  }
+
+  button {
+    display: none !important;
   }
 }
