@@ -573,6 +573,15 @@ function showResult(){
   const percent = Math.round(score / questions.length * 100);
   const gameInfo = (games[department] || []).find(item => item[0] === game);
   const gameTitle = gameInfo ? gameInfo[lang === "ar" ? 1 : 2] : game;
+  
+sendStudentData({
+  name: localStorage.getItem("ka_student_name") || "",
+  event: "إكمال لعبة",
+  game: gameTitle,
+  score: score,
+  total: questions.length,
+  percent: percent
+});
 
   $("gameArea").innerHTML = `
     <div class="game-card">
