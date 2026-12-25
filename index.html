@@ -1,59 +1,348 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101d35">
-  <meta name="description" content="ألعاب أكاديمية خرير الكوثر التعليمية">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon-192.png">
-  <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="styles.css">
-  <title>ألعاب خرير الكوثر التعليمية</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ألعاب أكاديمية خرير الكوثر التعليمية</title>
+
+  <meta name="theme-color" content="#101d3a">
+  <meta name="description" content="مكتبة الألعاب التعليمية التفاعلية لأكاديمية خرير الكوثر">
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+
+  <style>
+    body {
+      margin: 0;
+      background: #f8f3e8;
+      color: #101d3a;
+      font-family: Arial, sans-serif;
+    }
+
+    .site-header {
+      background: #101d3a;
+      color: #fff;
+      text-align: center;
+      padding: 25px 15px;
+      border-bottom: 4px solid #c9a44c;
+    }
+
+    .site-header h1 {
+      color: #e5c36b;
+      margin: 0 0 10px;
+      font-size: 27px;
+    }
+
+    .site-header p {
+      margin: 5px;
+      font-size: 16px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      padding: 15px;
+    }
+
+    .stat {
+      background: #fff;
+      border: 1px solid #dfc982;
+      border-radius: 12px;
+      padding: 12px 20px;
+      text-align: center;
+      min-width: 100px;
+    }
+
+    .stat strong {
+      display: block;
+      color: #a47b25;
+      font-size: 22px;
+    }
+
+    .main-content {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px 15px 45px;
+    }
+
+    .intro {
+      text-align: center;
+      margin: 20px auto 30px;
+    }
+
+    .intro h2 {
+      font-size: 25px;
+      color: #101d3a;
+    }
+
+    .intro p {
+      line-height: 1.8;
+    }
+
+    .department-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .department {
+      min-height: 145px;
+      padding: 20px;
+      border: 2px solid #d6b65d;
+      border-radius: 16px;
+      background: #fff;
+      color: #101d3a;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      transition: transform .2s, background .2s;
+    }
+
+    .department:active {
+      transform: scale(.97);
+      background: #f5ecd4;
+    }
+
+    .dept-icon {
+      font-size: 38px;
+    }
+
+    .game-area {
+      margin-top: 25px;
+    }
+
+    .game-card {
+      background: #fff;
+      border: 2px solid #d6b65d;
+      border-radius: 18px;
+      padding: 22px;
+      max-width: 750px;
+      margin: 20px auto;
+      text-align: center;
+    }
+
+    .game-card h2 {
+      color: #101d3a;
+      line-height: 1.6;
+    }
+
+    .question {
+      background: #f8f3e8;
+      border-radius: 12px;
+      padding: 22px 12px;
+      margin: 20px 0;
+      font-size: 20px;
+      font-weight: bold;
+      line-height: 1.8;
+    }
+
+    .answers {
+      display: grid;
+      gap: 12px;
+    }
+
+    .answer {
+      background: #fff;
+      border: 1px solid #c9a44c;
+      border-radius: 10px;
+      padding: 15px;
+      font-size: 17px;
+      cursor: pointer;
+    }
+
+    .answer.correct {
+      background: #d9f2df;
+      border-color: #278344;
+    }
+
+    .answer.wrong {
+      background: #f9dddd;
+      border-color: #bd3535;
+    }
+
+    .answer:disabled {
+      cursor: default;
+    }
+
+    .primary, .back {
+      border: 0;
+      border-radius: 10px;
+      padding: 13px 22px;
+      margin: 10px 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .primary {
+      background: #101d3a;
+      color: #fff;
+    }
+
+    .back {
+      background: #e9d9ae;
+      color: #101d3a;
+    }
+
+    .feedback {
+      margin: 15px;
+      font-weight: bold;
+      line-height: 1.7;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .result-score {
+      font-size: 48px;
+      font-weight: bold;
+      color: #a47b25;
+      margin: 20px;
+    }
+
+    .site-footer {
+      text-align: center;
+      background: #101d3a;
+      color: #fff;
+      padding: 22px 10px;
+      border-top: 4px solid #c9a44c;
+    }
+
+    #langBtn {
+      background: #d6b65d;
+      color: #101d3a;
+      border: 0;
+      border-radius: 20px;
+      padding: 10px 20px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .site-header h1 {
+        font-size: 22px;
+      }
+
+      .main-content {
+        padding: 12px;
+      }
+
+      .department-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .department {
+        min-height: 125px;
+        padding: 12px 7px;
+        font-size: 15px;
+      }
+
+      .dept-icon {
+        font-size: 32px;
+      }
+
+      .game-card {
+        padding: 15px 10px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header class="topbar">
-  <div class="brand">
-    <div class="mark">خ</div>
-    <div><strong>خرير الكوثر</strong><small data-i18n="subtitle">منصة الألعاب التعليمية</small></div>
-  </div>
-  <button id="langBtn" class="lang" aria-label="Change language">English</button>
-</header>
-<main>
-  <section class="hero">
-    <span class="eyebrow" data-i18n="welcome">مرحبا بك في عالم التعلم الممتع</span>
-    <h1 data-i18n="headline">نتعلم ونلعب ونرتقي</h1>
-    <p data-i18n="intro">ألعاب تعليمية تفاعلية للأطفال والكبار، تجمع بين المعرفة والمتعة.</p>
-    <div class="hero-actions">
-      <a class="primary" href="#departments" data-i18n="start">ابدأ اللعب</a>
-      <span class="tiny" data-i18n="levels">تعلم • تحدَّ • اجمع النجوم</span>
+
+  <header class="site-header">
+    <h1>أكاديمية خرير الكوثر التعليمية</h1>
+    <p data-i18n="subtitle">ألعاب تعليمية تفاعلية</p>
+    <button id="langBtn" type="button">English</button>
+  </header>
+
+  <main class="main-content">
+
+    <div class="stats">
+      <div class="stat">
+        <strong id="score">0</strong>
+        <span>النقاط</span>
+      </div>
+
+      <div class="stat">
+        <strong id="played">0</strong>
+        <span>الألعاب المكتملة</span>
+      </div>
     </div>
-  </section>
 
-  <section class="stats" aria-label="Progress">
-    <div><b id="score">0</b><span data-i18n="points">نقاطك</span></div>
-    <div><b id="played">0</b><span data-i18n="gamesPlayed">ألعاب مكتملة</span></div>
-    <div><b>★</b><span data-i18n="keepGoing">واصل التقدم</span></div>
-  </section>
+    <section id="departments">
 
-  <section id="departments" class="section">
-    <div class="section-head"><div><span class="eyebrow" data-i18n="library">مكتبة التعلم</span><h2 data-i18n="choose">اختر القسم</h2></div></div>
-    <div class="department-grid" id="departmentGrid"></div>
-  </section>
+      <div class="intro">
+        <h2 data-i18n="welcome">مرحبا بك في أكاديمية خرير الكوثر</h2>
+        <h2 data-i18n="headline">تعلم والعب واكتشف</h2>
+        <p data-i18n="intro">
+          مكتبة ألعاب تعليمية لجميع أقسام الأكاديمية
+        </p>
+        <p data-i18n="choose">
+          اختاري القسم الذي تريدين التعلم فيه
+        </p>
+      </div>
 
-  <section id="gameArea" class="game-area hidden" aria-live="polite">
-    <button id="backBtn" class="back">← <span data-i18n="back">العودة للأقسام</span></button>
-    <div class="game-card">
-      <span class="eyebrow" id="gameCategory">القرآن الكريم وعلوم التجويد</span>
-      <h2 id="gameTitle">تحدي أحكام النون الساكنة</h2>
-      <p id="question" class="question"></p>
-      <div id="answers" class="answers"></div>
-      <p id="feedback" class="feedback" role="status"></p>
-      <button id="nextBtn" class="primary full hidden" data-i18n="next">السؤال التالي</button>
-    </div>
-  </section>
-</main>
-<footer><span>© <span id="year"></span> Kharir Alkawther Educational Academy</span><span data-i18n="footer">العلم نور، والتعلم رحلة</span></footer>
-<script src="app.js"></script>
+      <div class="department-grid" id="departmentGrid">
+
+        <button class="department" type="button">
+          <span class="dept-icon">📖</span>
+          <span>القرآن الكريم وعلوم التجويد</span>
+        </button>
+
+        <button class="department" type="button">
+          <span class="dept-icon">🔤</span>
+          <span>اللغة العربية</span>
+        </button>
+
+        <button class="department" type="button">
+          <span class="dept-icon">🌙</span>
+          <span>العلوم الشرعية</span>
+        </button>
+
+        <button class="department" type="button">
+          <span class="dept-icon">🌍</span>
+          <span>اللغات والترجمة</span>
+        </button>
+
+        <button class="department" type="button">
+          <span class="dept-icon">🎓</span>
+          <span>المناهج الدراسية</span>
+        </button>
+
+      </div>
+    </section>
+
+    <section id="gameArea" class="game-area hidden"></section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>أكاديمية خرير الكوثر التعليمية</p>
+    <p>© <span id="year"></span> جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js");
+      });
+    }
+  </script>
+
 </body>
 </html>
