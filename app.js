@@ -87,7 +87,6 @@ q("ما الحكم في النون الساكنة قبل حرف القاف؟","�
 q("ما الحكم في التنوين قبل حرف الباء؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule for Tanween before Baa?","Iqlab",["Izhar","Idgham","Ikhfa"])
 ],
 };
-
 const words = {
 
 const words = {
