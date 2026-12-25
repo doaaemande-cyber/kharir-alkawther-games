@@ -637,23 +637,26 @@ sendStudentData({
         <h2>${escapeCertificateText(gameTitle)}</h2>
         <p>النتيجة: ${score} / ${questions.length}</p>
         <h2>${percent}%</h2>
-        <p>تاريخ الإنجاز: ${certificateDate}</p>
-        <p>أكاديمية خرير الكوثر التعليمية</p>
-      </div>
+        
+<p>تاريخ الإنجاز: ${certificateDate}</p>
+<p>أكاديمية خرير الكوثر التعليمية</p>
+<p>د. دعاء محمود مرسي</p>
+</div>
 
-      <button class="primary" onclick="window.print()">
-        طباعة الشهادة
-      </button>
-
-      <button class="back" id="backToDepartments">
-  الذهاب إلى الأقسام الرئيسية
+<button class="primary" onclick="window.print()">
+  طباعة الشهادة
 </button>
 
-    $("backToDepartments").onclick = showDepartments;
-  };
+<button class="back" id="backToDepartments">
+  الذهاب إلى الأقسام الرئيسية
+</button>
+`;
 
-  $("again").onclick = () => startGame(game);
-  $("home").onclick = showDepartments;
+$("backToDepartments").onclick = showDepartments;
+};
+
+$("again").onclick = () => startGame(game);
+$("home").onclick = showDepartments;
 }
 
 function escapeCertificateText(value){
