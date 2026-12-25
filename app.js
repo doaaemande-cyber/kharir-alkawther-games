@@ -190,8 +190,6 @@ q("ما الهدف من القلقلة؟","بيان صوت حرف القلقلة
 q("ما الذي ينبغي تجنبه عند أداء القلقلة؟","توليد حركة زائدة",["إظهار الحرف","تحقيق السكون","وضوح الصوت"],"What should be avoided when pronouncing Qalqalah?","Creating an extra vowel",["Pronouncing the letter clearly","Maintaining Sukoon","Clear sound"]),
 q("هل القلقلة في حروف (قطب جد) عند سكونها؟","نعم",["لا","عند فتحها فقط","عند كسرها فقط"],"Does Qalqalah occur on Qutb Jad letters when they are silent?","Yes",["No","Only with Fatha","Only with Kasra"])
 ],
-};
-],
 letters: [
 q("ما أول حرف في اللغة العربية؟","الألف",["الباء","التاء","الثاء"],"What is the first Arabic letter?","Alif",["Baa","Taa","Thaa"]),
 q("ما الحرف الذي يأتي بعد الألف؟","الباء",["التاء","الثاء","الجيم"],"Which letter comes after Alif?","Baa",["Taa","Thaa","Jeem"]),
