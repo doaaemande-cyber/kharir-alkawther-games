@@ -674,3 +674,16 @@ if(document.readyState==="loading"){
 }else{
   startApp();
 }
+
+const STUDENT_SHEET_URL = "https://script.google.com/macros/s/AKfycbxfwDgriPLERJvsnnvWzoUdWSycKMiCm87vINgRLPr8fSeElCvAHNsdWd1veNGJm77u/exec";
+
+function sendStudentData(data) {
+  fetch(STUDENT_SHEET_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: {
+      "Content-Type": "text/plain;charset=utf-8"
+    },
+    body: JSON.stringify(data)
+  });
+}
