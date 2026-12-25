@@ -166,13 +166,23 @@ function showGames(id){
 
 function startGame(id){
   game=id;
-  questions=id==="tajweed"
-    ? [...bank.noon,...bank.meem,...bank.madd,...bank.qalqalah]
-    : [...(bank[id]||[])];
+
+  if(id==="tajweed"){
+    questions=[
+      ...(bank.noon || []),
+      ...(bank.meem || []),
+      ...(bank.madd || []),
+      ...(bank.qalqalah || [])
+    ];
+  }else{
+    questions=[...(bank[id] || [])];
+  }
+
   if(!questions.length){
-    alert("هذه اللعبة قيد الإعداد");
+    alert("لا توجد أسئلة في هذه اللعبة حتى الآن");
     return;
   }
+
   questions=shuffle(questions);
   index=0;
   score=0;
