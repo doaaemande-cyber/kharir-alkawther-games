@@ -31,6 +31,7 @@ const games = {
     ["letters","الحروف الهجائية","Arabic Alphabet"],
     ["harakat","الحركات القصيرة","Short Vowels"],
     ["tanween","التنوين","Tanween"],
+    ["shadda","الشدة","Shaddah"],
     ["grammar","تحدي النحو","Grammar Challenge"],
     ["words","معاني الكلمات","Word Meanings"]
   ],
@@ -350,6 +351,61 @@ q("أي كلمة تنتهي بتنوين كسر؟","معلّمٍ",["معلّمً
 q("أي كلمة تنتهي بتنوين فتح؟","معلّمًا",["معلّمٌ","معلّمٍ","المعلّم"],"Which word ends with Fath Tanween?","معلّمًا",["معلّمٌ","معلّمٍ","المعلّم"]),
 q("ما فائدة تعلم التنوين؟","قراءة الكلمات ونطقها بصورة صحيحة",["حذف الحروف","تغيير ترتيب الحروف","إلغاء الحركات"],"Why do we learn Tanween?","To read and pronounce words correctly",["To remove letters","To change letter order","To remove vowels"])
 ],
+shadda: [
+q("ما الشدة؟","علامة تدل على تضعيف الحرف",["علامة مد","علامة تنوين","علامة سكون"],"What is Shaddah?","A sign indicating a doubled letter",["A Madd sign","A Tanween sign","A Sukoon sign"]),
+q("ما شكل علامة الشدة؟","ّ",["َ","ُ","ْ"],"What is the Shaddah sign?","ّ",["َ","ُ","ْ"]),
+q("كيف ننطق الحرف المشدد؟","كأن الحرف حرفان أولهما ساكن والثاني متحرك",["كحرف ساكن فقط","كحرف مد","كحرفين متحركين"],"How do we pronounce a doubled letter?","As two letters: the first silent and the second vowelled",["As only a silent letter","As a Madd letter","As two vowelled letters"]),
+q("هل الشدة تعني تكرار الحرف في النطق؟","نعم، مع إدغام الحرفين في النطق",["لا","تعني حذف الحرف","تعني إطالة الصوت"],"Does Shaddah indicate a doubled sound?","Yes, the two letters are merged in pronunciation",["No","It means deleting the letter","It means lengthening the sound"]),
+q("ما الحرف المشدد في كلمة مَدَّ؟","الدال",["الميم","الألف","لا يوجد"],"Which letter is doubled in مَدَّ?","Dal",["Meem","Alif","None"]),
+q("ما الحرف المشدد في كلمة رَبِّ؟","الباء",["الراء","الياء","لا يوجد"],"Which letter is doubled in رَبِّ?","Ba",["Ra","Ya","None"]),
+q("ما الحرف المشدد في كلمة عَلَّمَ؟","اللام",["العين","الميم","لا يوجد"],"Which letter is doubled in عَلَّمَ?","Lam",["Ayn","Meem","None"]),
+q("ما الحركة على الحرف المشدد في كلمة مَدَّ؟","الفتحة",["الكسرة","الضمة","السكون"],"Which vowel is on the doubled letter in مَدَّ?","Fatha",["Kasra","Damma","Sukoon"]),
+q("ما الحركة على الحرف المشدد في كلمة رَبِّ؟","الكسرة",["الفتحة","الضمة","السكون"],"Which vowel is on the doubled letter in رَبِّ?","Kasra",["Fatha","Damma","Sukoon"]),
+q("ما الحركة على الحرف المشدد في كلمة أُمُّ؟","الضمة",["الفتحة","الكسرة","السكون"],"Which vowel is on the doubled letter in أُمُّ?","Damma",["Fatha","Kasra","Sukoon"]),
+q("هل يمكن أن تأتي الشدة مع الفتحة؟","نعم",["لا","في آخر الكلمة فقط","في أول الكلمة فقط"],"Can Shaddah come with Fatha?","Yes",["No","Only at the end","Only at the beginning"]),
+q("هل يمكن أن تأتي الشدة مع الكسرة؟","نعم",["لا","في الأسماء فقط","في الأفعال فقط"],"Can Shaddah come with Kasra?","Yes",["No","Only in nouns","Only in verbs"]),
+q("هل يمكن أن تأتي الشدة مع الضمة؟","نعم",["لا","في الحروف فقط","في الأفعال فقط"],"Can Shaddah come with Damma?","Yes",["No","Only in particles","Only in verbs"]),
+q("أي كلمة تحتوي على شدة؟","قُوَّة",["قَلَم","كِتَاب","بَاب"],"Which word contains Shaddah?","قُوَّة",["قَلَم","كِتَاب","بَاب"]),
+q("أي كلمة لا تحتوي على شدة؟","قَلَم",["مُعَلِّم","جَنَّة","مَدَّ"],"Which word has no Shaddah?","قَلَم",["مُعَلِّم","جَنَّة","مَدَّ"]),
+q("كم حرفا ننطق عند الحرف المشدد من حيث الأصل؟","حرفين",["حرفا واحدا","ثلاثة أحرف","أربعة أحرف"],"How many letters are represented by a doubled letter?","Two",["One","Three","Four"]),
+q("ما الجزء الأول من الحرف المشدد؟","حرف ساكن",["حرف متحرك","حرف مد","تنوين"],"What is the first part of a doubled letter?","A silent letter",["A vowelled letter","A Madd letter","Tanween"]),
+q("ما الجزء الثاني من الحرف المشدد؟","حرف متحرك",["حرف ساكن","حرف مد","سكون فقط"],"What is the second part of a doubled letter?","A vowelled letter",["A silent letter","A Madd letter","Sukoon only"]),
+q("ما الحرف المشدد في كلمة جَنَّة؟","النون",["الجيم","التاء المربوطة","لا يوجد"],"Which letter is doubled in جَنَّة?","Noon",["Jeem","Ta Marbuta","None"]),
+q("ما الحرف المشدد في كلمة مُعَلِّم؟","اللام",["الميم","العين","لا يوجد"],"Which letter is doubled in مُعَلِّم?","Lam",["Meem","Ayn","None"]),
+q("ما الحرف المشدد في كلمة سَيَّارَة؟","الياء",["السين","الراء","لا يوجد"],"Which letter is doubled in سَيَّارَة?","Ya",["Seen","Ra","None"]),
+q("ما الحرف المشدد في كلمة حَقّ؟","القاف",["الحاء","الألف","لا يوجد"],"Which letter is doubled in حَقّ?","Qaf",["Ha","Alif","None"]),
+q("أي كلمة فيها شدة على الميم؟","أُمّ",["بَاب","نُور","قَلَم"],"Which word has Shaddah on Meem?","أُمّ",["بَاب","نُور","قَلَم"]),
+q("أي كلمة فيها شدة على النون؟","إِنَّ",["إِلَى","أَنَا","نُور"],"Which word has Shaddah on Noon?","إِنَّ",["إِلَى","أَنَا","نُور"]),
+q("أي كلمة فيها شدة على الراء؟","مَرَّ",["مَرَح","رَجُل","قَرَأَ"],"Which word has Shaddah on Ra?","مَرَّ",["مَرَح","رَجُل","قَرَأَ"]),
+q("أي كلمة فيها شدة على الباء؟","حُبّ",["بَيْت","بَحْر","كِتَاب"],"Which word has Shaddah on Ba?","حُبّ",["بَيْت","بَحْر","كِتَاب"]),
+q("هل الشدة من علامات ضبط الحروف؟","نعم",["لا","علامة ترقيم","علامة استفهام"],"Is Shaddah a letter-marking sign?","Yes",["No","A punctuation mark","A question mark"]),
+q("هل نكتب الحرف المشدد مرتين دائما؟","لا، نكتب حرفا واحدا وعليه شدة",["نعم، نكتبه مرتين","نحذف الحرف","نضع تنوينا"],"Do we always write a doubled letter twice?","No, one letter is written with Shaddah",["Yes, twice","We delete it","We add Tanween"]),
+q("ما القراءة الصحيحة لكلمة مَدَّ؟","مَدْدَ في أصل التحليل",["مَادَ","مَدَا","مَدَ"],"How is مَدَّ analyzed?","As a silent Dal followed by a vowelled Dal",["مَادَ","مَدَا","مَدَ"]),
+q("ما القراءة الصحيحة لكلمة عَلَّمَ؟","عَلْلَمَ في أصل التحليل",["عَالَمَ","عَلَمَ","عَلَّمْ"],"How is عَلَّمَ analyzed?","As a silent Lam followed by a vowelled Lam",["عَالَمَ","عَلَمَ","عَلَّمْ"]),
+q("ما الفرق بين بَ وبَّ؟","الثانية فيها شدة على الباء",["الأولى فيها شدة","لا فرق","الثانية فيها مد"],"What is the difference between بَ and بَّ?","The second has Shaddah on Ba",["The first has Shaddah","No difference","The second has Madd"]),
+q("ما الفرق بين نَ ونَّ؟","الثانية فيها شدة",["الأولى فيها شدة","لا فرق","الثانية ساكنة"],"What is the difference between نَ and نَّ?","The second has Shaddah",["The first has Shaddah","No difference","The second is silent"]),
+q("أي علامة تدل على تضعيف الحرف؟","الشدة",["الفتحة","الضمة","التنوين"],"Which sign indicates a doubled letter?","Shaddah",["Fatha","Damma","Tanween"]),
+q("هل يمكن أن تأتي الشدة في وسط الكلمة؟","نعم",["لا","في أول الكلمة فقط","في آخر الكلمة فقط"],"Can Shaddah appear in the middle of a word?","Yes",["No","Only at the beginning","Only at the end"]),
+q("هل يمكن أن تأتي الشدة في آخر الكلمة؟","نعم",["لا","في وسط الكلمة فقط","في أول الكلمة فقط"],"Can Shaddah appear at the end of a word?","Yes",["No","Only in the middle","Only at the beginning"]),
+q("أي كلمة تبدأ بحرف مشدد؟","الشَّمْس",["القَمَر","كِتَاب","قَلَم"],"Which word begins with a doubled letter?","الشَّمْس",["القَمَر","كِتَاب","قَلَم"]),
+q("ما الحرف المشدد في كلمة الشَّمْس؟","الشين",["اللام","الميم","السين"],"Which letter is doubled in الشَّمْس?","Sheen",["Lam","Meem","Seen"]),
+q("ما الحرف المشدد في كلمة الطَّالِب؟","الطاء",["اللام","الألف","الباء"],"Which letter is doubled in الطَّالِب?","Ta",["Lam","Alif","Ba"]),
+q("ما الحرف المشدد في كلمة النَّاس؟","النون",["الألف","السين","لا يوجد"],"Which letter is doubled in النَّاس?","Noon",["Alif","Seen","None"]),
+q("ما الحرف المشدد في كلمة الصَّبْر؟","الصاد",["الباء","الراء","لا يوجد"],"Which letter is doubled in الصَّبْر?","Sad",["Ba","Ra","None"]),
+q("أي كلمة فيها شدة مع كسرة؟","رَبِّ",["مَدَّ","أُمُّ","قُوَّة"],"Which word has Shaddah with Kasra?","رَبِّ",["مَدَّ","أُمُّ","قُوَّة"]),
+q("أي كلمة فيها شدة مع ضمة؟","أُمُّ",["رَبِّ","مَدَّ","حَقّ"],"Which word has Shaddah with Damma?","أُمُّ",["رَبِّ","مَدَّ","حَقّ"]),
+q("أي كلمة فيها شدة مع فتحة؟","مَدَّ",["رَبِّ","أُمّ","حَقّ"],"Which word has Shaddah with Fatha?","مَدَّ",["رَبِّ","أُمّ","حَقّ"]),
+q("هل الشدة تغير طريقة نطق الكلمة؟","نعم",["لا","تغير الكتابة فقط","لا تؤثر"],"Does Shaddah change pronunciation?","Yes",["No","It changes writing only","It has no effect"]),
+q("ماذا يحدث إذا أهملنا الشدة في القراءة؟","قد يتغير نطق الكلمة ومعناها",["لا يحدث شيء","تصبح الكلمة أطول","تختفي الحركات"],"What may happen if Shaddah is ignored?","Pronunciation and meaning may change",["Nothing","The word becomes longer","Vowels disappear"]),
+q("ما الشدة في كلمة اللّٰه؟","علامة على اللام الثانية",["علامة على الهاء","علامة مد","تنوين"],"Where is Shaddah in اللّٰه?","On the second Lam",["On Ha","A Madd sign","Tanween"]),
+q("أي كلمة فيها حرف مشدد مرتين؟","الشَّدَّة",["قَلَم","بَيْت","نُور"],"Which word contains two doubled letters?","الشَّدَّة",["قَلَم","بَيْت","نُور"]),
+q("كم شدة في كلمة الشَّدَّة؟","شدتان",["شدة واحدة","ثلاث شدات","لا توجد شدة"],"How many Shaddah signs are in الشَّدَّة?","Two",["One","Three","None"]),
+q("ما فائدة تعلم الشدة؟","قراءة الكلمات قراءة صحيحة",["حذف الحروف","إلغاء الحركات","تغيير ترتيب الكلمات"],"Why do we learn Shaddah?","To read words correctly",["To delete letters","To remove vowels","To change word order"]),
+q("أي كلمة تنطق فيها النون مشددة؟","إِنَّ",["أَنَا","نُور","مِنْ"],"In which word is Noon doubled?","إِنَّ",["أَنَا","نُور","مِنْ"]),
+q("أي كلمة تنطق فيها اللام مشددة؟","مُعَلِّم",["لَعِبَ","لَبَن","قَلَم"],"In which word is Lam doubled?","مُعَلِّم",["لَعِبَ","لَبَن","قَلَم"]),
+q("أي كلمة تنطق فيها القاف مشددة؟","حَقّ",["قَلَم","قَمَر","قَرَأَ"],"In which word is Qaf doubled?","حَقّ",["قَلَم","قَمَر","قَرَأَ"]),
+q("ما علامة الحرف المشدد في المصحف؟","الشدة فوق الحرف",["الفتحة تحته","السكون فوقه فقط","التنوين"],"Where is the Shaddah sign placed?","Above the letter",["Below it","Only Sukoon above it","Tanween"])
+],
 };
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختاري لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
@@ -470,13 +526,13 @@ function showQuestion(){
   points+=10;
 
   const celebrations = [
-    ["🌟 ✨ ⭐ ✨ 🌟","أحسنت! إجابة رائعة!"],
-    ["🎉 🎊 🎉 🎊 🎉","ممتاز! واصلي التقدم!"],
-    ["🏆 ✨ 🏆 ✨ 🏆","بطلة! إجابة متميزة!"],
-    ["💛 🌟 💛 🌟 💛","رائع! أنت تتألقين!"],
-    ["🎈 🎉 🎈 🎉 🎈","يا سلام! إجابة صحيحة!"],
-    ["🌸 ✨ 🌸 ✨ 🌸","أبدعت! استمري!"]
-  ];
+  ["🌟 ✨ ⭐ ✨ 🌟","أحسنت! إجابة رائعة!"],
+  ["🎉 🎊 🎉 🎊 🎉","ممتاز! إلى مزيد من التقدم!"],
+  ["🏆 ✨ 🏆 ✨ 🏆","إنجاز متميز!"],
+  ["💛 🌟 💛 🌟 💛","رائع! استمر في التألق!"],
+  ["🎈 🎉 🎈 🎉 🎈","يا سلام! إجابة صحيحة!"],
+  ["🌸 ✨ 🌸 ✨ 🌸","إبداع يستحق التقدير!"]
+];
 
   const celebration = celebrations[
     Math.floor(Math.random()*celebrations.length)
