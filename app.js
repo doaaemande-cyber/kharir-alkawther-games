@@ -564,20 +564,91 @@ $("answers").appendChild(b);
   };
 }
 
+
 function showResult(){
   played++;
   save();
-  const percent=Math.round(score/questions.length*100);
-  $("gameArea").innerHTML=`
+
+  const percent = Math.round(score / questions.length * 100);
+  const gameInfo = (games[department] || []).find(item => item[0] === game);
+  const gameTitle = gameInfo ? gameInfo[lang === "ar" ? 1 : 2] : game;
+
+  $("gameArea").innerHTML = `
     <div class="game-card">
       <h2>${t("result")}</h2>
       <h3>${score} / ${questions.length}</h3>
       <p>${percent}%</p>
-      <button class="primary" id="again">${t("retry")}</button>
-      <button class="back" id="home">${t("home")}</button>
+
+      <input
+        id="learnerName"
+        type="text"
+        placeholder="اكتب اسم المتعلم"
+        style="width:90%;padding:12px;margin:12px 0;border:1px solid #d6ad45;border-radius:10px;font-size:17px;"
+      >
+
+      <button class="primary" id="certificateBtn">
+        إصدار الشهادة
+      </button>
+
+      <button class="primary" id="again">
+        ${t("retry")}
+      </button>
+
+      <button class="back" id="home">
+        ${t("home")}
+      </button>
     </div>`;
-  $("again").onclick=()=>startGame(game);
-  $("home").onclick=showDepartments;
+
+  $("certificateBtn").onclick = () => {
+    const name = $("learnerName").value.trim();
+
+    if(!name){
+      alert("يرجى كتابة الاسم أولا");
+      return;
+    }
+
+    const certificateDate = new Date().toLocaleDateString(
+      lang === "ar" ? "ar-EG" : "en-US"
+    );
+
+    $("gameArea").innerHTML = `
+      <div class="certificate" id="certificate">
+        <h2>أكاديمية خرير الكوثر التعليمية</h2>
+        <h1>شهادة إتمام</h1>
+        <p>تُمنح هذه الشهادة إلى:</p>
+        <h2>${escapeCertificateText(name)}</h2>
+        <p>تقديرا لإتمام لعبة:</p>
+        <h2>${escapeCertificateText(gameTitle)}</h2>
+        <p>النتيجة: ${score} / ${questions.length}</p>
+        <h2>${percent}%</h2>
+        <p>تاريخ الإنجاز: ${certificateDate}</p>
+        <p>أكاديمية خرير الكوثر التعليمية</p>
+      </div>
+
+      <button class="primary" onclick="window.print()">
+        طباعة الشهادة
+      </button>
+
+      <button class="back" id="home">
+        ${t("home")}
+      </button>
+    `;
+
+    $("home").onclick = showDepartments;
+  };
+
+  $("again").onclick = () => startGame(game);
+  $("home").onclick = showDepartments;
+}
+
+function escapeCertificateText(value){
+  return value.replace(/[&<>"']/g, char => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[char]);
 }
 
 function startApp(){
