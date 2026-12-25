@@ -32,55 +32,61 @@ function q(ar,correct,wrong,en,correctEn,wrongEn){
 }
 
 const bank = {
-  noon:[
-    q("ما حروف الإظهار الحلقي؟","ء هـ ع ح غ خ",["ي ر م ل و ن","ب م","ق ط ب ج د"],"What are the throat letters of Izhar?","ء هـ ع ح غ خ",["Y R M L W N","B M","Q T B J D"]),
-    q("ما حكم النون الساكنة قبل الباء؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule before Baa?","Iqlab",["Izhar","Idgham","Ikhfa"])
-  ],
-  meem:[
-    q("ما حكم الميم الساكنة قبل الباء؟","الإخفاء الشفوي",["الإظهار الشفوي","الإدغام الشفوي","الإقلاب"],"What is the rule before Baa?","Ikhfa Shafawi",["Izhar Shafawi","Idgham Shafawi","Iqlab"]),
-    q("ما حكم الميم الساكنة قبل الميم؟","الإدغام الشفوي",["الإظهار الشفوي","الإخفاء الشفوي","الإظهار الحلقي"],"What is the rule before Meem?","Idgham Shafawi",["Izhar Shafawi","Ikhfa Shafawi","Izhar Halqi"])
-  ],
-  madd:[
-    q("كم مقدار المد الطبيعي؟","حركتان",["أربع حركات","ست حركات","حركة واحدة"],"How long is natural Madd?","Two counts",["Four counts","Six counts","One count"]),
-    q("ما حروف المد؟","الألف والواو والياء",["الباء والتاء والثاء","اللام والراء والنون","الجيم والحاء والخاء"],"What are the Madd letters?","Alif, Waw and Ya",["Baa, Taa and Thaa","Lam, Raa and Noon","Jeem, Haa and Khaa"])
-  ],
-  qalqalah:[
-    q("ما حروف القلقلة؟","ق ط ب ج د",["ء هـ ع ح غ خ","ي ر م ل و ن","س ش ص ض"],"What are the Qalqalah letters?","Q T B J D",["ء هـ ع ح غ خ","Y R M L W N","S SH SAD DAD"]),
-    q("متى تظهر القلقلة؟","عند سكون حرف من حروف القلقلة",["عند فتح الحرف","عند كسره فقط","عند ضمه فقط"],"When does Qalqalah occur?","When a Qalqalah letter is sakin",["When opened","When kasrah","When dammah"])
-  ],
-  grammar:[
-    q("ما نوع كلمة يكتب؟","فعل مضارع",["اسم","فعل ماض","حرف"],"What type of word is Yaktubu?","Present verb",["Noun","Past verb","Particle"]),
-    q("ما علامة رفع المبتدأ المفرد؟","الضمة",["الفتحة","الكسرة","السكون"],"What is the sign of a nominative singular subject?","Dammah",["Fathah","Kasrah","Sukoon"])
-  ],
-  words:[
-    q("ما جمع كلمة كتاب؟","كتب",["كاتبون","مكتبات","كتابات"],"What is the plural of Kitab?","Kutub",["Katiboon","Maktabat","Kitabat"]),
-    q("ما مضاد كلمة قريب؟","بعيد",["سريع","جميل","كبير"],"What is the opposite of near?","Far",["Fast","Beautiful","Big"])
-  ],
-  belief:[
-    q("كم عدد أركان الإيمان؟","ستة",["خمسة","أربعة","سبعة"],"How many pillars of faith are there?","Six",["Five","Four","Seven"]),
-    q("من خاتم الأنبياء؟","محمد صلى الله عليه وسلم",["موسى عليه السلام","عيسى عليه السلام","إبراهيم عليه السلام"],"Who is the final prophet?","Muhammad",["Musa","Isa","Ibrahim"])
-  ],
-  worship:[
-    q("كم عدد الصلوات المفروضة؟","خمس صلوات",["ثلاث صلوات","أربع صلوات","ست صلوات"],"How many obligatory prayers are there?","Five",["Three","Four","Six"]),
-    q("ما العبادة التي تكون في رمضان؟","الصيام",["الحج","الأضحية","الاعتكاف فقط"],"Which act of worship is observed in Ramadan?","Fasting",["Hajj","Sacrifice","I'tikaf"])
-  ],
-  english:[
-    q("ما معنى كلمة Book؟","كتاب",["قلم","مدرسة","باب"],"What does Book mean?","A book",["Pen","School","Door"]),
-    q("ما معنى كلمة Teacher؟","معلم",["طالب","طبيب","مهندس"],"What does Teacher mean?","Teacher",["Student","Doctor","Engineer"])
-  ],
-  translation:[
-    q("ما ترجمة Water؟","ماء",["هواء","نار","تراب"],"Translate Water.","Water",["Air","Fire","Soil"]),
-    q("ما ترجمة School؟","مدرسة",["مستشفى","مكتبة","منزل"],"Translate School.","School",["Hospital","Library","Home"])
-  ],
-  math:[
-    q("ما ناتج 5 + 3؟","8",["6","7","9"],"What is 5 + 3?","8",["6","7","9"]),
-    q("ما ناتج 10 - 4؟","6",["5","7","8"],"What is 10 - 4?","6",["5","7","8"])
-  ],
-  general:[
-    q("كم عدد أيام الأسبوع؟","سبعة أيام",["خمسة أيام","ستة أيام","ثمانية أيام"],"How many days are in a week?","Seven",["Five","Six","Eight"]),
-    q("ما عاصمة مصر؟","القاهرة",["الإسكندرية","الأقصر","أسوان"],"What is the capital of Egypt?","Cairo",["Alexandria","Luxor","Aswan"])
-  ]
-};
+  
+noon: [
+q("ما أحكام النون الساكنة والتنوين؟","أربعة أحكام",["ثلاثة أحكام","خمسة أحكام","حكمان"],"How many rules apply to Noon Sakinah and Tanween?","Four",["Three","Five","Two"]),
+q("ما حروف الإظهار الحلقي؟","ء هـ ع ح غ خ",["ي ر م ل و ن","ق ط ب ج د","س ش ص ض"],"What are the throat letters of Izhar?","ء هـ ع ح غ خ",["Y R M L W N","Q T B J D","S SH SAD DAD"]),
+q("كم عدد حروف الإظهار؟","ستة",["خمسة","أربعة","سبعة"],"How many Izhar letters are there?","Six",["Five","Four","Seven"]),
+q("ما معنى الإظهار؟","إخراج الحرف من مخرجه بوضوح",["إدخال حرف في حرف","قلب النون ميما","إخفاء النون"],"What does Izhar mean?","Pronouncing the letter clearly",["Merging one letter into another","Changing Noon into Meem","Hiding Noon"]),
+q("ما حروف الإدغام؟","يرملون",["ء هـ ع ح غ خ","ق ط ب ج د","ص ذ ث ك ج"],"What are the Idgham letters?","Yarmaloon",["Throat letters","Q T B J D","SAD DHAL THA KAF JEEM"]),
+q("كم عدد حروف الإدغام؟","ستة",["أربعة","خمسة","سبعة"],"How many Idgham letters are there?","Six",["Four","Five","Seven"]),
+q("ما حروف الإدغام بغنة؟","ي ن م و",["ل ر","ء هـ ع ح","ق ط ب"],"Which letters cause Idgham with Ghunnah?","Y N M W",["L R","Throat letters","Q T B"]),
+q("ما حروف الإدغام بغير غنة؟","ل ر",["ي ن م و","ء هـ ع ح","ق ط ب ج"],"Which letters cause Idgham without Ghunnah?","L R",["Y N M W","Throat letters","Q T B J"]),
+q("ما حكم النون الساكنة قبل الباء؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule when Noon Sakinah is followed by Baa?","Iqlab",["Izhar","Idgham","Ikhfa"]),
+q("ما حرف الإقلاب؟","الباء",["الميم","اللام","الراء"],"Which letter causes Iqlab?","Baa",["Meem","Lam","Raa"]),
+q("كم عدد حروف الإقلاب؟","حرف واحد",["حرفان","ثلاثة","ستة"],"How many Iqlab letters are there?","One",["Two","Three","Six"]),
+q("ما معنى الإقلاب؟","قلب النون الساكنة أو التنوين ميما مخفاة",["إظهار النون","إدغام النون في اللام","حذف النون"],"What does Iqlab mean?","Changing Noon into a concealed Meem",["Pronouncing Noon clearly","Merging Noon into Lam","Removing Noon"]),
+q("كم عدد حروف الإخفاء الحقيقي؟","خمسة عشر",["ستة","ستة عشر","أربعة عشر"],"How many Ikhfa letters are there?","Fifteen",["Six","Sixteen","Fourteen"]),
+q("ما الحكم في (مِنْ بَعْدِ)؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule in Min Ba'd?","Iqlab",["Izhar","Idgham","Ikhfa"]),
+q("ما الحكم في (مِنْ هَادٍ)؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule in Min Haad?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ رَبِّهِمْ)؟","الإدغام بغير غنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Min Rabbihim?","Idgham without Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ يَعْمَلْ)؟","الإدغام بغنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Min Ya'mal?","Idgham with Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ شَرِّ)؟","الإخفاء الحقيقي",["الإظهار","الإقلاب","الإدغام"],"What is the rule in Min Sharri?","Ikhfa Haqiqi",["Izhar","Iqlab","Idgham"]),
+q("ما الحكم في (سَمِيعٌ عَلِيمٌ)؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule in Samee'un Aleem?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
+q("ما الحكم في (غَفُورٌ رَحِيمٌ)؟","الإدغام بغير غنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Ghafoorur Raheem?","Idgham without Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (عَلِيمٌ وَاسِعٌ)؟","الإدغام بغنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Aleemun Wasi'?","Idgham with Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (قَوْمًا بُورًا)؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule in Qawman Boora?","Iqlab",["Izhar","Idgham","Ikhfa"]),
+q("ما الحكم في (مِنْ قَبْلُ)؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule in Min Qablu?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
+q("هل التنوين يكون في الأسماء؟","نعم",["لا","في الأفعال فقط","في الحروف فقط"],"Does Tanween occur in nouns?","Yes",["No","Only verbs","Only particles"]),
+q("هل النون الساكنة تأتي في وسط الكلمة وآخرها؟","نعم",["لا، في أولها فقط","في آخرها فقط","في وسطها فقط"],"Can Noon Sakinah occur in the middle and at the end of a word?","Yes",["Only at the beginning","Only at the end","Only in the middle"]),
+q("هل التنوين يأتي في أول الكلمة؟","لا",["نعم دائما","في الأفعال فقط","في الحروف فقط"],"Can Tanween occur at the beginning of a word?","No",["Yes, always","Only in verbs","Only in particles"]),
+q("ما علامة التنوين؟","تكرار الحركة",["السكون","الشدة","المد"],"What indicates Tanween?","A doubled vowel mark",["Sukoon","Shaddah","Madd"]),
+q("ما نوع التنوين في (كتابٌ)؟","تنوين ضم",["تنوين فتح","تنوين كسر","لا يوجد تنوين"],"What type of Tanween is in Kitaabun?","Dammah Tanween",["Fathah Tanween","Kasrah Tanween","No Tanween"]),
+q("ما نوع التنوين في (كتابًا)؟","تنوين فتح",["تنوين ضم","تنوين كسر","لا يوجد تنوين"],"What type of Tanween is in Kitaaban?","Fathah Tanween",["Dammah Tanween","Kasrah Tanween","No Tanween"]),
+q("ما نوع التنوين في (كتابٍ)؟","تنوين كسر",["تنوين ضم","تنوين فتح","لا يوجد تنوين"],"What type of Tanween is in Kitaabin?","Kasrah Tanween",["Dammah Tanween","Fathah Tanween","No Tanween"]),
+q("ما حكم النون الساكنة قبل العين؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule before the letter Ayn?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
+q("ما حكم النون الساكنة قبل اللام؟","الإدغام بغير غنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule before Lam?","Idgham without Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما حكم النون الساكنة قبل النون؟","الإدغام بغنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule before Noon?","Idgham with Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما حكم التنوين قبل الميم؟","الإدغام بغنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule for Tanween before Meem?","Idgham with Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما حكم التنوين قبل الفاء؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule for Tanween before Faa?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
+q("ما حكم النون الساكنة قبل الخاء؟","الإظهار الحلقي",["الإخفاء","الإدغام","الإقلاب"],"What is the rule before Khaa?","Izhar Halqi",["Ikhfa","Idgham","Iqlab"]),
+q("ما حكم النون الساكنة قبل الواو؟","الإدغام بغنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule before Waw?","Idgham with Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما حكم النون الساكنة قبل الراء؟","الإدغام بغير غنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule before Raa?","Idgham without Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ عِلْمٍ)؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule in Min Ilm?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ مَالٍ)؟","الإدغام بغنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Min Maal?","Idgham with Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ ذَكَرٍ)؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule in Min Dhakarin?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
+q("ما الحكم في (أَنْعَمْتَ)؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule in An'amta?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ لَدُنْهُ)؟","الإدغام بغير غنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Min Ladunhu?","Idgham without Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (مِنْ صَلْصَالٍ)؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule in Min Salsaal?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
+q("ما الحكم في (عَلِيمٌ خَبِيرٌ)؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule in Aleemun Khabeer?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
+q("ما الحكم في (هُدًى لِلْمُتَّقِينَ)؟","الإدغام بغير غنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Hudal lil-Muttaqeen?","Idgham without Ghunnah",["Izhar","Iqlab","Ikhfa"]),
+q("ما الحكم في (يَوْمَئِذٍ تُحَدِّثُ)؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule in Yawma'idhin Tuhaddith?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
+q("ما الحكم في (مِنْ جُوعٍ)؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule in Min Joo'?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
+q("ما الحكم في (مِنْ هَادٍ)؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule in Min Haad?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
+q("ما الحكم في النون الساكنة قبل حرف القاف؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule before Qaaf?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
+q("ما الحكم في التنوين قبل حرف الباء؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule for Tanween before Baa?","Iqlab",["Izhar","Idgham","Ikhfa"])
+],
+
 
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختاري لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
