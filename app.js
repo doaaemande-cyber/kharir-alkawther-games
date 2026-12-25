@@ -86,6 +86,24 @@ q("ما الحكم في (مِنْ هَادٍ)؟","الإظهار الحلقي",[
 q("ما الحكم في النون الساكنة قبل حرف القاف؟","الإخفاء الحقيقي",["الإظهار","الإدغام","الإقلاب"],"What is the rule before Qaaf?","Ikhfa Haqiqi",["Izhar","Idgham","Iqlab"]),
 q("ما الحكم في التنوين قبل حرف الباء؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule for Tanween before Baa?","Iqlab",["Izhar","Idgham","Ikhfa"])
 ],
+  
+meem: [
+q("ما أحكام الميم الساكنة؟","ثلاثة أحكام",["حكمان","أربعة أحكام","خمسة أحكام"],"How many rules apply to Meem Sakinah?","Three",["Two","Four","Five"]),
+q("ما أحكام الميم الساكنة الثلاثة؟","الإخفاء الشفوي والإدغام الشفوي والإظهار الشفوي",["الإظهار والإدغام والإقلاب","المد والقصر واللين","التفخيم والترقيق والإمالة"],"What are the three rules of Meem Sakinah?","Ikhfa, Idgham and Izhar Shafawi",["Izhar, Idgham and Iqlab","Madd, Qasr and Leen","Tafkheem, Tarqeeq and Imalah"]),
+q("متى يكون الإخفاء الشفوي؟","عند الباء",["عند الميم","عند الفاء","عند اللام"],"When does Ikhfa Shafawi occur?","Before Baa",["Before Meem","Before Faa","Before Lam"]),
+q("ما حرف الإخفاء الشفوي؟","الباء",["الميم","الواو","الفاء"],"Which letter causes Ikhfa Shafawi?","Baa",["Meem","Waw","Faa"]),
+q("متى يكون الإدغام الشفوي؟","عند الميم",["عند الباء","عند الفاء","عند النون"],"When does Idgham Shafawi occur?","Before Meem",["Before Baa","Before Faa","Before Noon"]),
+q("ما حرف الإدغام الشفوي؟","الميم",["الباء","اللام","الراء"],"Which letter causes Idgham Shafawi?","Meem",["Baa","Lam","Raa"]),
+q("متى يكون الإظهار الشفوي؟","عند باقي الحروف غير الباء والميم",["عند الباء فقط","عند الميم فقط","عند النون واللام فقط"],"When does Izhar Shafawi occur?","Before all letters except Baa and Meem",["Before Baa only","Before Meem only","Before Noon and Lam only"]),
+q("لماذا سمي الإخفاء الشفوي بهذا الاسم؟","لأن الميم تخرج من الشفتين وتخفى عند الباء",["لأنه يحدث في الحلق","لأنه بلا غنة","لأنه خاص بالنون"],"Why is it called Ikhfa Shafawi?","Because Meem is concealed before Baa using the lips",["Because it occurs in the throat","Because it has no Ghunnah","Because it applies only to Noon"]),
+q("ما الحكم في (تَرْمِيهِمْ بِحِجَارَةٍ)؟","الإخفاء الشفوي",["الإدغام الشفوي","الإظهار الشفوي","الإقلاب"],"What is the rule in Tarmeehim Bihijarah?","Ikhfa Shafawi",["Idgham Shafawi","Izhar Shafawi","Iqlab"]),
+q("ما الحكم في (لَكُمْ مَا)؟","الإدغام الشفوي",["الإخفاء الشفوي","الإظهار الشفوي","الإظهار الحلقي"],"What is the rule in Lakum Ma?","Idgham Shafawi",["Ikhfa Shafawi","Izhar Shafawi","Izhar Halqi"]),
+q("ما الحكم في (أَمْ لَمْ)؟","الإظهار الشفوي",["الإخفاء الشفوي","الإدغام الشفوي","الإقلاب"],"What is the rule in Am Lam?","Izhar Shafawi",["Ikhfa Shafawi","Idgham Shafawi","Iqlab"]),
+q("ما مخرج الميم؟","الشفتان",["الحلق","اللسان","الخيشوم"],"Where is Meem articulated?","The two lips",["The throat","The tongue","The nasal passage"]),
+q("هل تصاحب الغنة أحكام الميم الساكنة؟","نعم",["لا","في الإظهار فقط","في الإدغام فقط"],"Is Ghunnah involved in Meem Sakinah rules?","Yes",["No","Only in Izhar","Only in Idgham"]),
+q("ما مقدار الغنة في الإدغام الشفوي؟","حركتان",["حركة واحدة","ثلاث حركات","أربع حركات"],"How long is Ghunnah in Idgham Shafawi?","Two counts",["One count","Three counts","Four counts"]),
+q("ما مقدار الغنة في الإخفاء الشفوي؟","حركتان",["حركة واحدة","ثلاث حركات","أربع حركات"],"How long is Ghunnah in Ikhfa Shafawi?","Two counts",["One count","Three counts","Four counts"])
+],
 };
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختاري لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
