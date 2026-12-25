@@ -466,18 +466,40 @@ function showQuestion(){
         if(a.textContent===correct)a.classList.add("correct");
       });
       if(option===correct){
-        score++;
-        points+=10;
-        $("feedback").textContent=t("correct");
-      }else{
-        b.classList.add("wrong");
-        $("feedback").textContent=t("wrong")+correct;
-      }
-      save();
-      $("nextBtn").classList.remove("hidden");
-    };
-    $("answers").appendChild(b);
-  });
+  score++;
+  points+=10;
+
+  const celebrations = [
+    ["🌟 ✨ ⭐ ✨ 🌟","أحسنت! إجابة رائعة!"],
+    ["🎉 🎊 🎉 🎊 🎉","ممتاز! واصلي التقدم!"],
+    ["🏆 ✨ 🏆 ✨ 🏆","بطلة! إجابة متميزة!"],
+    ["💛 🌟 💛 🌟 💛","رائع! أنت تتألقين!"],
+    ["🎈 🎉 🎈 🎉 🎈","يا سلام! إجابة صحيحة!"],
+    ["🌸 ✨ 🌸 ✨ 🌸","أبدعت! استمري!"]
+  ];
+
+  const celebration = celebrations[
+    Math.floor(Math.random()*celebrations.length)
+  ];
+
+  $("feedback").innerHTML =
+    `<div class="celebration">
+      <div class="celebration-stars">${celebration[0]}</div>
+      <div class="celebration-message">${celebration[1]}</div>
+      <div class="celebration-points">+10 ⭐</div>
+    </div>`;
+
+  $("feedback").classList.add("celebration-active");
+
+}else{
+  b.classList.add("wrong");
+  $("feedback").textContent=t("wrong")+correct;
+}
+save();
+$("nextBtn").classList.remove("hidden");
+};
+$("answers").appendChild(b);
+});
 
   $("nextBtn").onclick=()=>{
     index++;
