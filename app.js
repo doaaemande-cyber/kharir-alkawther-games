@@ -247,10 +247,8 @@ function startGame(id){
   }
 
   if(!questions.length){
-    alert("عدد أسئلة المدود: " + (bank.madd || []).length);
-    return;
+    alert("عدد أسئلة القلقلة: " + (bank.qalqalah || []).length);
   }
-
   questions=shuffle(questions);
   index=0;
   score=0;
