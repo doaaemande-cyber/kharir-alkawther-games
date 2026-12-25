@@ -294,7 +294,7 @@ function showGames(id){
       <div class="department-grid" id="gameList"></div>
     </div>`;
   $("backHome").onclick=showDepartments;
-  games[id].forEach(g=>{
+  (games[id] || []).forEach(g=>{
     const b=document.createElement("button");
     b.type="button";
     b.className="department";
@@ -318,7 +318,7 @@ function startGame(id){
   }
 
   if(!questions.length){
-    alert("عدد أسئلة القلقلة: " + (bank.qalqalah || []).length);
+    alert("عدد أسئلة 0: " + (bank.qalqalah || []).length);
   }
   questions=shuffle(questions);
   index=0;
