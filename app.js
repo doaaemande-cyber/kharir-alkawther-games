@@ -414,6 +414,12 @@ const words = {
 
 function t(key){return words[lang][key] || key;}
 
+function getStudentLevel(){
+  if(points >= 600) return "👑 نجم الأكاديمية";
+  if(points >= 300) return "🥇 متميز";
+  if(points >= 100) return "⭐ متقدم";
+  return "🌱 مبتدئ";
+}
 function save(){
   localStorage.setItem("ka_points",points);
   localStorage.setItem("ka_played",played);
