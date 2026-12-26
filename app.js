@@ -298,111 +298,7 @@ q("أي من الآتي ليس حركة قصيرة؟","السكون",["الفت�
 q("كم عدد الحركات القصيرة الأساسية؟","ثلاث",["اثنتان","أربع","خمس"],"How many basic short vowels are there?","Three",["Two","Four","Five"]),
 q("ما فائدة تعلم الحركات؟","قراءة الحروف والكلمات قراءة صحيحة",["حذف الحروف","تغيير ترتيب الكلمات","إطالة كل الأصوات"],"Why do we learn short vowels?","To read letters and words correctly",["To remove letters","To change word order","To lengthen every sound"])
 ],
-  
-const $ = id => document.getElementById(id);
-
-let lang = localStorage.getItem("ka_lang") || "ar";
-let points = Number(localStorage.getItem("ka_points") || 0);
-let played = Number(localStorage.getItem("ka_played") || 0);
-let department = "";
-let game = "";
-let questions = [];
-let index = 0;
-let score = 0;
-let answered = false;
-
-const sections = [
-  {id:"quran",icon:"📖",ar:"القرآن الكريم وعلوم التجويد",en:"Quran and Tajweed"},
-  {id:"arabic",icon:"🔤",ar:"اللغة العربية",en:"Arabic Language"},
-  {id:"islamic",icon:"🌙",ar:"العلوم الشرعية",en:"Islamic Studies"},
-  {id:"languages",icon:"🌍",ar:"اللغات والترجمة",en:"Languages and Translation"},
-  {id:"curricula",icon:"🎓",ar:"المناهج الدراسية",en:"School Curricula"}
-];
-
-const games = {
-  quran:[
-    ["noon","أحكام النون الساكنة","Noon Sakinah Rules"],
-    ["meem","أحكام الميم الساكنة","Meem Sakinah Rules"],
-    ["madd","أحكام المدود","Madd Rules"],
-    ["qalqalah","القلقلة","Qalqalah"],
-    ["tajweed","اختبار التجويد الشامل","Tajweed Quiz"]
-  ],
-  arabic:[
-    ["letters","الحروف الهجائية","Arabic Alphabet"],
-    ["harakat","الحركات القصيرة","Short Vowels"],
-    ["tanween","التنوين","Tanween"],
-    ["shadda","الشدة","Shaddah"],
-    ["grammar","تحدي النحو","Grammar Challenge"],
-    ["words","معاني الكلمات","Word Meanings"]
-  ],
-  islamic:[
-    ["belief","العقيدة","Islamic Beliefs"],
-    ["worship","العبادات","Worship"]
-  ],
-  languages:[
-    ["english","مفردات الإنجليزية","English Vocabulary"],
-    ["translation","تحدي الترجمة","Translation Challenge"]
-  ],
-  curricula:[
-    ["math","تحدي الحساب","Math Challenge"],
-    ["general","معلومات عامة","General Knowledge"]
-  ]
-};
-
-function q(ar,correct,wrong,en,correctEn,wrongEn){
-  return {ar,correct,wrong,en,correctEn,wrongEn};
-}
-
-const bank = {
-  
-noon: [
-q("ما أحكام النون الساكنة والتنوين؟","أربعة أحكام",["ثلاثة أحكام","خمسة أحكام","حكمان"],"How many rules apply to Noon Sakinah and Tanween?","Four",["Three","Five","Two"]),
-q("ما حروف الإظهار الحلقي؟","ء هـ ع ح غ خ",["ي ر م ل و ن","ق ط ب ج د","س ش ص ض"],"What are the throat letters of Izhar?","ء هـ ع ح غ خ",["Y R M L W N","Q T B J D","S SH SAD DAD"]),
-q("كم عدد حروف الإظهار؟","ستة",["خمسة","أربعة","سبعة"],"How many Izhar letters are there?","Six",["Five","Four","Seven"]),
-q("ما معنى الإظهار؟","إخراج الحرف من مخرجه بوضوح",["إدخال حرف في حرف","قلب النون ميما","إخفاء النون"],"What does Izhar mean?","Pronouncing the letter clearly",["Merging one letter into another","Changing Noon into Meem","Hiding Noon"]),
-q("ما حروف الإدغام؟","يرملون",["ء هـ ع ح غ خ","ق ط ب ج د","ص ذ ث ك ج"],"What are the Idgham letters?","Yarmaloon",["Throat letters","Q T B J D","SAD DHAL THA KAF JEEM"]),
-q("كم عدد حروف الإدغام؟","ستة",["أربعة","خمسة","سبعة"],"How many Idgham letters are there?","Six",["Four","Five","Seven"]),
-q("ما حروف الإدغام بغنة؟","ي ن م و",["ل ر","ء هـ ع ح","ق ط ب"],"Which letters cause Idgham with Ghunnah?","Y N M W",["L R","Throat letters","Q T B"]),
-q("ما حروف الإدغام بغير غنة؟","ل ر",["ي ن م و","ء هـ ع ح","ق ط ب ج"],"Which letters cause Idgham without Ghunnah?","L R",["Y N M W","Throat letters","Q T B J"]),
-q("ما حكم النون الساكنة قبل الباء؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule when Noon Sakinah is followed by Baa?","Iqlab",["Izhar","Idgham","Ikhfa"]),
-q("ما حرف الإقلاب؟","الباء",["الميم","اللام","الراء"],"Which letter causes Iqlab?","Baa",["Meem","Lam","Raa"]),
-q("كم عدد حروف الإقلاب؟","حرف واحد",["حرفان","ثلاثة","ستة"],"How many Iqlab letters are there?","One",["Two","Three","Six"]),
-q("ما معنى الإقلاب؟","قلب النون الساكنة أو التنوين ميما مخفاة",["إظهار النون","إدغام النون في اللام","حذف النون"],"What does Iqlab mean?","Changing Noon into a concealed Meem",["Pronouncing Noon clearly","Merging Noon into Lam","Removing Noon"]),
-q("كم عدد حروف الإخفاء الحقيقي؟","خمسة عشر",["ستة","ستة عشر","أربعة عشر"],"How many Ikhfa letters are there?","Fifteen",["Six","Sixteen","Fourteen"]),
-q("ما الحكم في (مِنْ بَعْدِ)؟","الإقلاب",["الإظهار","الإدغام","الإخفاء"],"What is the rule in Min Ba'd?","Iqlab",["Izhar","Idgham","Ikhfa"]),
-q("ما الحكم في (مِنْ هَادٍ)؟","الإظهار الحلقي",["الإدغام","الإقلاب","الإخفاء"],"What is the rule in Min Haad?","Izhar Halqi",["Idgham","Iqlab","Ikhfa"]),
-q("ما الحكم في (مِنْ رَبِّهِمْ)؟","الإدغام بغير غنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Min Rabbihim?","Idgham without Ghunnah",["Izhar","Iqlab","Ikhfa"]),
-q("ما الحكم في (مِنْ يَعْمَلْ)؟","الإدغام بغنة",["الإظهار","الإقلاب","الإخفاء"],"What is the rule in Min Ya'mal?","Idgham with Ghunnah",["Izhar","Iqlab","Ikhfa"]),
-q("ما الحركة التي نسمع معها صوت أُ؟","الضمة",["الفتحة","الكسرة","السكون"],"Which vowel gives the sound u?","Damma",["Fatha","Kasra","Sukoon"]),
-q("ما الحركة الموجودة على حرف الميم في مُعَلِّم؟","الضمة",["الفتحة","الكسرة","السكون"],"What vowel is on Meem in مُعَلِّم?","Damma",["Fatha","Kasra","Sukoon"]),
-q("ما الحركة الموجودة على حرف السين في سَمَك؟","الفتحة",["الكسرة","الضمة","السكون"],"What vowel is on Seen in سَمَك?","Fatha",["Kasra","Damma","Sukoon"]),
-q("ما الحركة الموجودة على حرف اللام في لِسان؟","الكسرة",["الفتحة","الضمة","السكون"],"What vowel is on Lam in لِسان?","Kasra",["Fatha","Damma","Sukoon"]),
-q("أي حرف عليه ضمة في جُبْن؟","الجيم",["الباء","النون","لا يوجد"],"Which letter has Damma in جُبْن?","Jeem",["Baa","Noon","None"]),
-q("أي حرف عليه فتحة في فَتَحَ؟","الفاء والتاء والحاء",["الفاء فقط","التاء فقط","الحاء فقط"],"Which letters have Fatha in فَتَحَ?","Faa, Taa and Haa",["Faa only","Taa only","Haa only"]),
-q("أي كلمة تحتوي على ثلاث فتحات؟","ذَهَبَ",["ذُهُب","ذِهْب","ذَهْب"],"Which word has three Fathas?","ذَهَبَ",["ذُهُب","ذِهْب","ذَهْب"]),
-q("أي كلمة تحتوي على ضمتين؟","رُسُل",["رَسَل","رِسِل","رَسُل"],"Which word has two Damma sounds?","رُسُل",["رَسَل","رِسِل","رَسُل"]),
-q("أي كلمة تحتوي على كسرتين؟","إِبِل",["أَبَل","أُبُل","إَبَل"],"Which word has two Kasra sounds?","إِبِل",["أَبَل","أُبُل","إَبَل"]),
-q("ما الحركة التي تجعل صوت الحرف مفتوحا؟","الفتحة",["الكسرة","الضمة","السكون"],"Which vowel makes the letter sound open?","Fatha",["Kasra","Damma","Sukoon"]),
-q("ما الحركة التي تجعل صوت الحرف مكسورا؟","الكسرة",["الفتحة","الضمة","السكون"],"Which vowel gives the letter an i sound?","Kasra",["Fatha","Damma","Sukoon"]),
-q("ما الحركة التي تجعل الشفتين مستديرتين؟","الضمة",["الفتحة","الكسرة","السكون"],"Which vowel is pronounced with rounded lips?","Damma",["Fatha","Kasra","Sukoon"]),
-q("هل الفتحة توضع فوق الحرف؟","نعم",["لا","تحت الحرف","قبل الحرف"],"Is Fatha placed above the letter?","Yes",["No","Below the letter","Before the letter"]),
-q("هل الكسرة توضع تحت الحرف؟","نعم",["لا","فوق الحرف","بعد الحرف"],"Is Kasra placed below the letter?","Yes",["No","Above the letter","After the letter"]),
-q("هل الضمة توضع تحت الحرف؟","لا",["نعم","دائما","أحيانا"],"Is Damma placed below the letter?","No",["Yes","Always","Sometimes"]),
-q("ما الحركة على حرف الراء في رُز؟","الضمة",["الفتحة","الكسرة","السكون"],"What vowel is on Raa in رُز?","Damma",["Fatha","Kasra","Sukoon"]),
-q("ما الحركة على حرف الباء في بِنت؟","الكسرة",["الفتحة","الضمة","السكون"],"What vowel is on Baa in بِنت?","Kasra",["Fatha","Damma","Sukoon"]),
-q("ما الحركة على حرف الدال في دَرَسَ؟","الفتحة",["الكسرة","الضمة","السكون"],"What vowel is on Dal in دَرَسَ?","Fatha",["Kasra","Damma","Sukoon"]),
-q("أي مقطع نطقه مَ؟","مَ",["مِ","مُ","مْ"],"Which syllable sounds like ma?","مَ",["مِ","مُ","مْ"]),
-q("أي مقطع نطقه لِ؟","لِ",["لَ","لُ","لْ"],"Which syllable sounds like li?","لِ",["لَ","لُ","لْ"]),
-q("أي مقطع نطقه نُ؟","نُ",["نَ","نِ","نْ"],"Which syllable sounds like nu?","نُ",["نَ","نِ","نْ"]),
-q("ما الفرق بين بَ وبِ؟","الأولى بفتحة والثانية بكسرة",["الأولى بضمة والثانية بفتحة","لا فرق","الأولى بسكون والثانية بضمة"],"What is the difference between بَ and بِ?","The first has Fatha and the second Kasra",["The first has Damma and the second Fatha","No difference","The first has Sukoon and the second Damma"]),
-q("ما الفرق بين تُ وتَ؟","الأولى بضمة والثانية بفتحة",["الأولى بكسرة والثانية بضمة","لا فرق","الأولى بفتحة والثانية بكسرة"],"What is the difference between تُ and تَ?","The first has Damma and the second Fatha",["The first has Kasra and the second Damma","No difference","The first has Fatha and the second Kasra"]),
-q("ما الفرق بين سِ وسُ؟","الأولى بكسرة والثانية بضمة",["الأولى بفتحة والثانية بسكون","لا فرق","الأولى بضمة والثانية بفتحة"],"What is the difference between سِ and سُ?","The first has Kasra and the second Damma",["The first has Fatha and the second Sukoon","No difference","The first has Damma and the second Fatha"]),
-q("هل الحركات القصيرة تطيل الصوت مثل المد؟","لا",["نعم","دائما","في كل الكلمات"],"Do short vowels lengthen the sound like Madd?","No",["Yes","Always","In every word"]),
-q("أي من الآتي ليس حركة قصيرة؟","السكون",["الفتحة","الكسرة","الضمة"],"Which of these is not a short vowel?","Sukoon",["Fatha","Kasra","Damma"]),
-q("كم عدد الحركات القصيرة الأساسية؟","ثلاث",["اثنتان","أربع","خمس"],"How many basic short vowels are there?","Three",["Two","Four","Five"]),
-q("ما فائدة تعلم الحركات؟","قراءة الحروف والكلمات قراءة صحيحة",["حذف الحروف","تغيير ترتيب الكلمات","إطالة كل الأصوات"],"Why do we learn short vowels?","To read letters and words correctly",["To remove letters","To change word order","To lengthen every sound"])
-],
-tanween: [
+  tanween: [
 q("ما التنوين؟","نون ساكنة زائدة تنطق ولا تكتب",["حرف متحرك","حرف مد","شدة"],"What is Tanween?","An extra silent Noon pronounced but not written",["A vowelled letter","A Madd letter","Shaddah"]),
 q("كم نوعا للتنوين؟","ثلاثة أنواع",["نوعان","أربعة أنواع","خمسة أنواع"],"How many types of Tanween are there?","Three types",["Two","Four","Five"]),
 q("ما أنواع التنوين؟","فتح وضم وكسر",["فتح وكسر فقط","ضم وسكون","مد وشدة"],"What are the types of Tanween?","Fath, Damm and Kasr",["Fath and Kasr only","Damm and Sukoon","Madd and Shaddah"]),
@@ -455,7 +351,7 @@ q("أي كلمة تنتهي بتنوين كسر؟","معلّمٍ",["معلّمً
 q("أي كلمة تنتهي بتنوين فتح؟","معلّمًا",["معلّمٌ","معلّمٍ","المعلّم"],"Which word ends with Fath Tanween?","معلّمًا",["معلّمٌ","معلّمٍ","المعلّم"]),
 q("ما فائدة تعلم التنوين؟","قراءة الكلمات ونطقها بصورة صحيحة",["حذف الحروف","تغيير ترتيب الحروف","إلغاء الحركات"],"Why do we learn Tanween?","To read and pronounce words correctly",["To remove letters","To change letter order","To remove vowels"])
 ],
-shadda: [
+  shadda: [
 q("ما الشدة؟","علامة تدل على تضعيف الحرف",["علامة مد","علامة تنوين","علامة سكون"],"What is Shaddah?","A sign indicating a doubled letter",["A Madd sign","A Tanween sign","A Sukoon sign"]),
 q("ما شكل علامة الشدة؟","ّ",["َ","ُ","ْ"],"What is the Shaddah sign?","ّ",["َ","ُ","ْ"]),
 q("كيف ننطق الحرف المشدد؟","كأن الحرف حرفان أولهما ساكن والثاني متحرك",["كحرف ساكن فقط","كحرف مد","كحرفين متحركين"],"How do we pronounce a doubled letter?","As two letters: the first silent and the second vowelled",["As only a silent letter","As a Madd letter","As two vowelled letters"]),
