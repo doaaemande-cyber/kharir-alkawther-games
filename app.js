@@ -524,6 +524,9 @@ function showQuestion(){
       if(option===correct){
   score++;
   points+=10;
+        score++;
+points+=10;
+localStorage.setItem("ka_points", points);
 
   const celebrations = [
   ["🌟 ✨ ⭐ ✨ 🌟","أحسنت! إجابة رائعة!"],
