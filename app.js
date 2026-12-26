@@ -804,6 +804,50 @@ function showResult(){
       alert("يرجى كتابة الاسم أولا");
       return;
     }
+function showResult(){
+  played++;
+  save();
+
+  const percent = Math.round(score / questions.length * 100);
+  const gameInfo = (games[department] || []).find(item => item[0] === game);
+  const gameTitle = gameInfo ? gameInfo[lang === "ar" ? 1 : 2] : game;
+
+  if(pointsAwardKey){
+    localStorage.setItem(pointsAwardKey, "yes");
+  }
+
+  sendStudentData({
+    name: localStorage.getItem("ka_student_name") || "",
+    event: "إكمال لعبة",
+    game: gameTitle,
+    score: score,
+    total: questions.length,
+    percent: percent
+  });
+
+  $("gameArea").innerHTML = `
+    <div class="game-card">
+      <h2>${t("result")}</h2>
+      <h3>${score} / ${questions.length}</h3>
+      <p>${percent}%</p>
+
+      <input id="learnerName" type="text"
+        placeholder="اكتب اسم المتعلم"
+        value="${escapeCertificateText(localStorage.getItem("ka_student_name") || "")}"
+        style="width:90%;padding:12px;margin:12px 0;border:1px solid #d6ad45;border-radius:10px;font-size:17px;">
+
+      <button class="primary" id="certificateBtn">إصدار الشهادة</button>
+      <button class="primary" id="again">${t("retry")}</button>
+      <button class="back" id="home">${t("home")}</button>
+    </div>`;
+
+  $("certificateBtn").onclick = () => {
+    const name = $("learnerName").value.trim();
+
+    if(!name){
+      alert("يرجى كتابة الاسم أولا");
+      return;
+    }
 
     localStorage.setItem("ka_student_name", name);
 
@@ -826,17 +870,9 @@ function showResult(){
         <p>د. دعاء محمود مرسي</p>
       </div>
 
-      <button class="primary" onclick="window.print()">
-        طباعة الشهادة
-      </button>
-
-      <button class="primary" id="retryGame">
-        إعادة اللعبة
-      </button>
-
-      <button class="back" id="backToDepartments">
-        الذهاب إلى الأقسام الرئيسية
-      </button>
+      <button class="primary" onclick="window.print()">طباعة الشهادة</button>
+      <button class="primary" id="retryGame">إعادة اللعبة</button>
+      <button class="back" id="backToDepartments">الذهاب إلى الأقسام الرئيسية</button>
     `;
 
     $("backToDepartments").onclick = showDepartments;
