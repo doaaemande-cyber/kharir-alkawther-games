@@ -439,7 +439,7 @@ function showDepartments(){
     b.type="button";
     b.className="department";
     b.innerHTML=`<span class="dept-icon">${s.icon}</span><span>${s[lang]}</span>`;
-    b.onclick=()=>showGames(s.id);
+    b.onclick=()=>{alert("تم الضغط على القسم: "+s.id);showGames(s.id);};
     grid.appendChild(b);
   });
   save();
