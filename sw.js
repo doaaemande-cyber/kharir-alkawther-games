@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "kharir-games-v2";
+const CACHE_NAME = "kharir-games-v11";
 
 const FILES_TO_CACHE = [
   "./",
