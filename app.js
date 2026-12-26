@@ -425,6 +425,7 @@ function save(){
   localStorage.setItem("ka_played",played);
   localStorage.setItem("ka_lang",lang);
   if($("score")) $("score").textContent=points;
+  if($("studentLevel")) $("studentLevel").textContent=getStudentLevel();
   if($("played")) $("played").textContent=played;
   if($("year")) $("year").textContent=new Date().getFullYear();
 }
