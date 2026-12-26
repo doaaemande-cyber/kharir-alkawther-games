@@ -1,5 +1,6 @@
 
 const $ = id => document.getElementById(id);
+alert("ملف الألعاب يعمل");
 
 let lang = localStorage.getItem("ka_lang") || "ar";
 let points = Number(localStorage.getItem("ka_points") || 0);
