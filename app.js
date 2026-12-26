@@ -524,8 +524,6 @@ function showQuestion(){
       if(option===correct){
   score++;
   points+=10;
-        score++;
-points+=10;
 localStorage.setItem("ka_points", points);
 
   const celebrations = [
@@ -573,14 +571,21 @@ function showResult(){
   const percent = Math.round(score / questions.length * 100);
   const gameInfo = (games[department] || []).find(item => item[0] === game);
   const gameTitle = gameInfo ? gameInfo[lang === "ar" ? 1 : 2] : game;
-sendStudentData({
-  name: localStorage.getItem("ka_student_name") || "",
-  event: "إكمال لعبة",
-  game: gameTitle,
-  score: score,
-  total: questions.length,
-  percent: percent
-});
+    const studentName = localStorage.getItem("ka_student_name") || "";
+  const completionKey = "ka_completed_" + encodeURIComponent(studentName) + "_" + game;
+  const perfectKey = "ka_perfect_" + encodeURIComponent(studentName) + "_" + game;
+
+  if (!localStorage.getItem(completionKey)) {
+    points += 20;
+    localStorage.setItem(completionKey, "1");
+  }
+
+  if (score === questions.length && !localStorage.getItem(perfectKey)) {
+    points += 50;
+    localStorage.setItem(perfectKey, "1");
+  }
+
+  save();
 sendStudentData({
   name: localStorage.getItem("ka_student_name") || "",
   event: "إكمال لعبة",
