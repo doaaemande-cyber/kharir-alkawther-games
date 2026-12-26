@@ -444,7 +444,6 @@ function showDepartments(){
   });
   save();
 }
-
 function showGames(id){
   department=id;
   $("departments").classList.add("hidden");
@@ -570,11 +569,11 @@ $("answers").appendChild(b);
     if(index<questions.length)showQuestion();
     else showResult();
   };
-  
+ } 
 function showResult(){
   played++;
   save();
-
+  
   const percent = Math.round(score / questions.length * 100);
   const gameInfo = (games[department] || []).find(item => item[0] === game);
   const gameTitle = gameInfo ? gameInfo[lang === "ar" ? 1 : 2] : game;
