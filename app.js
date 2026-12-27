@@ -36,9 +36,9 @@ const games = {
     ["tanween","التنوين","Tanween"],
     ["shadda","الشدة","Shaddah"],
     ["madd","حروف المد","Madd Letters"],
-["grammarBeginner","النحو للمبتدئين","Beginner Grammar"],
-["grammarIntermediate","النحو المتوسط","Intermediate Grammar"],
-["grammarAdvanced","النحو المتقدم","Advanced Grammar"],
+    ["grammarBeginner","النحو للمبتدئين","Beginner Grammar"],
+    ["grammarIntermediate","النحو المتوسط","Intermediate Grammar"],
+    ["grammarAdvanced","النحو المتقدم","Advanced Grammar"],
     ["grammar","تحدي النحو الشامل","Comprehensive Grammar Challenge"],
     ["words","معاني الكلمات","Word Meanings"]
   ],
