@@ -42,7 +42,7 @@ const games = {
     ["grammar","تحدي النحو الشامل","Comprehensive Grammar Challenge"],
     ["words","معاني الكلمات – مبتدئ","Word Meanings – Beginner"],
     ["wordsIntermediate","معاني الكلمات – متوسط","Word Meanings – Intermediate"],
-    ["wordsAdvanced","معاني الكلمات – متقدم","Word Meanings – Advanced"]
+    ["wordsAdvanced","معاني الكلمات – متقدم","Word Meanings – Advanced"],
     ["wordsChallenge","تحدي معاني الكلمات الشامل","Comprehensive Word Meanings Challenge"]
   ],
   islamic:[
