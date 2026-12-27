@@ -536,6 +536,7 @@ function showQuestion(){
         if(a.textContent===correct)a.classList.add("correct");
       });
       if(option===correct){
+        playApplause();
   score++;
   points+=10;
 localStorage.setItem("ka_points", points);
