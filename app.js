@@ -420,6 +420,13 @@ function getStudentLevel(){
   if(points >= 100) return "⭐ متقدم";
   return "🌱 مبتدئ";
 }
+function playApplause(){
+  const audio = new Audio(
+    "https://www.soundjay.com/human/sounds/applause-8.mp3"
+  );
+  audio.volume = 0.7;
+  audio.play().catch(() => {});
+}
 function save(){
   localStorage.setItem("ka_points",points);
   localStorage.setItem("ka_played",played);
