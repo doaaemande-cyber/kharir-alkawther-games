@@ -823,30 +823,82 @@ function showDepartments(){
     b.innerHTML=`<span class="dept-icon">${s.icon}</span><span>${s[lang]}</span>`;
     b.onclick=()=>showGames(s.id);
     grid.appendChild(b);
-  });
+  )};
   save();
+  
 }
 function showGames(id){
-  department=id;
+  department = id;
+
   $("departments").classList.add("hidden");
-  const area=$("gameArea");
+
+  const area = $("gameArea");
   area.classList.remove("hidden");
-  area.innerHTML=`
+
+  const wheelArea = $("wheelArea");
+  wheelArea.classList.remove("hidden");
+
+  area.innerHTML = `
     <div class="game-card">
       <button class="back" id="backHome">← ${t("back")}</button>
       <h2>${sections.find(s=>s.id===id)[lang]}</h2>
       <p>${t("choose")}</p>
       <div class="department-grid" id="gameList"></div>
     </div>`;
-  $("backHome").onclick=showDepartments;
+
+  $("backHome").onclick = showDepartments;
+
   (games[id] || []).forEach(g=>{
-    const b=document.createElement("button");
-    b.type="button";
-    b.className="department";
-    b.innerHTML=`<span class="dept-icon">🎮</span><span>${g[lang==="ar"?1:2]}</span>`;
-    b.onclick=()=>startGame(g[0]);
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "department";
+    b.innerHTML = `<span class="dept-icon">🎮</span><span>${g[lang==="ar"?1:2]}</span>`;
+    b.onclick = ()=>startGame(g[0]);
     $("gameList").appendChild(b);
   });
+
+  const spinButton = $("spinWheel");
+  const wheel = $("challengeWheel");
+  const result = $("wheelResult");
+
+  spinButton.disabled = false;
+  result.textContent = "";
+  wheel.style.transition = "none";
+  wheel.style.transform = "rotate(0deg)";
+  wheel.dataset.rotation = "0";
+
+  spinButton.onclick = () => {
+    const choices = games[id] || [];
+
+    if(!choices.length) return;
+
+    spinButton.disabled = true;
+    result.textContent = "🎡 العجلة تدور...";
+
+    const selected = choices[
+      Math.floor(Math.random() * choices.length)
+    ];
+
+    const rotation = Number(wheel.dataset.rotation || 0)
+      + 1800
+      + Math.floor(Math.random() * 360);
+
+    wheel.style.transition = "transform 4s ease-out";
+    wheel.style.transform = `rotate(${rotation}deg)`;
+    wheel.dataset.rotation = String(rotation);
+
+    setTimeout(() => {
+      result.textContent =
+        "🌟 وقع الاختيار على: " + selected[lang==="ar"?1:2];
+
+      spinButton.disabled = false;
+
+      setTimeout(() => {
+        startGame(selected[0]);
+      }, 1500);
+
+    }, 4100);
+  };
 }
 
 function startGame(id){
