@@ -425,6 +425,7 @@ function playApplause(){
   applauseAudio.currentTime = 0;
   applauseAudio.play().catch(() => {});
 }
+
 function save(){
   localStorage.setItem("ka_points",points);
   localStorage.setItem("ka_played",played);
