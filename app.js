@@ -58,7 +58,6 @@ function q(ar,correct,wrong,en,correctEn,wrongEn){
 }
 
 const bank = {
-
   
 makharij: [
 q("كم عدد المخارج العامة للحروف؟","خمسة مخارج",["ثلاثة مخارج","أربعة مخارج","سبعة مخارج"],"How many general articulation areas are there?","Five",["Three","Four","Seven"]),
@@ -114,7 +113,6 @@ q("أي مجموعة تخرج من وسط اللسان؟","الجيم والشي
 q("ما المخرج العام الذي يجمع حروف اللسان؟","اللسان",["الحلق","الجوف","الخيشوم"],"Which general articulation area includes the tongue letters?","Tongue",["Throat","Oral cavity","Nasal passage"]),
 q("أي حرف يخرج من مخرج الجوف؟","الألف المدية",["الهمزة","الفاء","العين"],"Which letter comes from the oral cavity?","Madd Alif",["Hamzah","Faa","Ayn"])
 ],
-  
 sifat: [
 q("ما المقصود بصفات الحروف؟","الكيفية التي تعرض للحرف عند النطق به",["مواضع خروج الحروف","عدد الحروف","أسماء الحروف"],"What are letter characteristics?","The qualities accompanying a letter when pronounced",["Articulation points","Number of letters","Letter names"]),
 q("كم عدد الصفات المتضادة؟","خمس مجموعات",["ثلاث مجموعات","أربع مجموعات","سبع مجموعات"],"How many groups of contrasting characteristics are there?","Five groups",["Three","Four","Seven"]),
