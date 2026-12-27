@@ -791,34 +791,42 @@ function showGames(id){
 }
 
 function startGame(id){
-  game=id;
+  game = id;
+
   if(!registerStudent()) return;
-  if(id==="tajweed"){
-    questions=[
+
+  if(id === "tajweed"){
+
+    questions = [
       ...(bank.noon || []),
       ...(bank.meem || []),
       ...(bank.madd || []),
       ...(bank.qalqalah || [])
-if(id === "grammar"){
-  questions = [
-    ...(bank.grammarBeginner || []),
-    ...(bank.grammarIntermediate || []),
-    ...(bank.grammarAdvanced || [])
-  ];
-} else {
-  questions = bank[id] || [];
-}
-    
     ];
-  }else{questions = id === "qalqalah" ? [...(bank.qalqalah || [])] : [...(bank[id] || [])];
+
+  } else if(id === "grammar"){
+
+    questions = [
+      ...(bank.grammarBeginner || []),
+      ...(bank.grammarIntermediate || []),
+      ...(bank.grammarAdvanced || [])
+    ];
+
+  } else {
+
+    questions = [...(bank[id] || [])];
+
   }
 
   if(!questions.length){
-    alert("عدد أسئلة 0: " + (bank.qalqalah || []).length);
+    alert("لا توجد أسئلة متاحة في هذه اللعبة.");
+    return;
   }
-  questions=shuffle(questions);
-  index=0;
-  score=0;
+
+  questions = shuffle(questions);
+  index = 0;
+  score = 0;
+
   showQuestion();
 }
 
