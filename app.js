@@ -30,8 +30,10 @@ const games = {
   arabic:[
     ["letters","الحروف الهجائية","Arabic Alphabet"],
     ["harakat","الحركات القصيرة","Short Vowels"],
+    ["sukoon","السكون","Sukoon"],
     ["tanween","التنوين","Tanween"],
     ["shadda","الشدة","Shaddah"],
+    ["madd","حروف المد","Madd Letters"],
     ["grammar","تحدي النحو","Grammar Challenge"],
     ["words","معاني الكلمات","Word Meanings"]
   ],
@@ -298,6 +300,28 @@ q("أي من الآتي ليس حركة قصيرة؟","السكون",["الفت�
 q("كم عدد الحركات القصيرة الأساسية؟","ثلاث",["اثنتان","أربع","خمس"],"How many basic short vowels are there?","Three",["Two","Four","Five"]),
 q("ما فائدة تعلم الحركات؟","قراءة الحروف والكلمات قراءة صحيحة",["حذف الحروف","تغيير ترتيب الكلمات","إطالة كل الأصوات"],"Why do we learn short vowels?","To read letters and words correctly",["To remove letters","To change word order","To lengthen every sound"])
 ],
+  sukoon: [
+q("ما المقصود بالسكون؟","خلو الحرف من الحركة",["إطالة الصوت","تكرار الحرف","تحريك الحرف"],"What does Sukoon mean?","A letter without a vowel",["Lengthening the sound","Repeating the letter","Adding a vowel"]),
+q("ما علامة السكون؟","( ْ )",["( َ )","( ُ )","( ِ )"],"What is the Sukoon sign?","( ْ )",["( َ )","( ُ )","( ِ )"]),
+q("أي حرف مما يأتي عليه سكون؟","مْ",["مَ","مُ","مِ"],"Which letter has Sukoon?","مْ",["مَ","مُ","مِ"]),
+q("أي حرف عليه فتحة؟","بَ",["بْ","بُ","بِ"],"Which letter has Fatha?","بَ",["بْ","بُ","بِ"]),
+q("أي حرف عليه ضمة؟","تُ",["تْ","تَ","تِ"],"Which letter has Damma?","تُ",["تْ","تَ","تِ"]),
+q("أي حرف عليه كسرة؟","لِ",["لْ","لَ","لُ"],"Which letter has Kasra?","لِ",["لْ","لَ","لُ"]),
+q("ما الحرف الساكن في كلمة أَكْلٌ؟","الكاف",["الهمزة","اللام","لا يوجد حرف ساكن"],"Which letter has Sukoon in أَكْلٌ?","Kaaf",["Hamza","Laam","There is no silent letter"]),
+q("ما الحرف الساكن في كلمة مَكْتَبٌ؟","الكاف",["الميم","التاء","الباء"],"Which letter has Sukoon in مَكْتَبٌ?","Kaaf",["Meem","Taa","Baa"]),
+q("ما الحرف الساكن في كلمة يَكْتُبُ؟","الكاف",["الياء","التاء","الباء"],"Which letter has Sukoon in يَكْتُبُ?","Kaaf",["Yaa","Taa","Baa"]),
+q("ما الحرف الساكن في كلمة بَحْرٌ؟","الحاء",["الباء","الراء","لا يوجد حرف ساكن"],"Which letter has Sukoon in بَحْرٌ?","Haa",["Baa","Raa","There is no silent letter"]),
+q("ما الحرف الساكن في كلمة نَجْمٌ؟","الجيم",["النون","الميم","لا يوجد حرف ساكن"],"Which letter has Sukoon in نَجْمٌ?","Jeem",["Noon","Meem","There is no silent letter"]),
+q("ما الحرف الساكن في كلمة أَرْضٌ؟","الراء",["الهمزة","الضاد","لا يوجد حرف ساكن"],"Which letter has Sukoon in أَرْضٌ?","Raa",["Hamza","Daad","There is no silent letter"]),
+q("ما الحرف الساكن في كلمة يَفْهَمُ؟","الفاء",["الياء","الهاء","الميم"],"Which letter has Sukoon in يَفْهَمُ?","Faa",["Yaa","Haa","Meem"]),
+q("ما الحرف الساكن في كلمة قَلْبٌ؟","اللام",["القاف","الباء","لا يوجد حرف ساكن"],"Which letter has Sukoon in قَلْبٌ?","Laam",["Qaaf","Baa","There is no silent letter"]),
+q("أي كلمة تحتوي على حرف الدال الساكن؟","يَدْخُلُ",["دَرَسَ","دَفْتَرٌ","دُعَاءٌ"],"Which word contains a silent Daal?","يَدْخُلُ",["دَرَسَ","دَفْتَرٌ","دُعَاءٌ"]),
+q("أي كلمة تحتوي على حرف السين الساكن؟","يَسْجُدُ",["سَمَكٌ","سَفَرٌ","سُوقٌ"],"Which word contains a silent Seen?","يَسْجُدُ",["سَمَكٌ","سَفَرٌ","سُوقٌ"]),
+q("أي كلمة تحتوي على حرف الميم الساكن؟","أَمْرٌ",["مَلِكٌ","مَطَرٌ","مُعَلِّمٌ"],"Which word contains a silent Meem?","أَمْرٌ",["مَلِكٌ","مَطَرٌ","مُعَلِّمٌ"]),
+q("أي كلمة تحتوي على حرف اللام الساكن؟","قَلْعَةٌ",["لَعِبَ","لَبَنٌ","لِسَانٌ"],"Which word contains a silent Laam?","قَلْعَةٌ",["لَعِبَ","لَبَنٌ","لِسَانٌ"]),
+q("أي كلمة تحتوي على حرف النون الساكن؟","يَنْصُرُ",["نَصَرَ","نُورٌ","نَمِرٌ"],"Which word contains a silent Noon?","يَنْصُرُ",["نَصَرَ","نُورٌ","نَمِرٌ"]),
+q("كيف ننطق الحرف الساكن؟","دون إضافة حركة قصيرة إليه",["بإضافة فتحة إليه","بإضافة ضمة إليه","بإضافة كسرة إليه"],"How do we pronounce a letter with Sukoon?","Without adding a short vowel to it",["By adding Fatha","By adding Damma","By adding Kasra"])
+],
   tanween: [
 q("ما التنوين؟","نون ساكنة زائدة تنطق ولا تكتب",["حرف متحرك","حرف مد","شدة"],"What is Tanween?","An extra silent Noon pronounced but not written",["A vowelled letter","A Madd letter","Shaddah"]),
 q("كم نوعا للتنوين؟","ثلاثة أنواع",["نوعان","أربعة أنواع","خمسة أنواع"],"How many types of Tanween are there?","Three types",["Two","Four","Five"]),
@@ -405,6 +429,28 @@ q("أي كلمة تنطق فيها النون مشددة؟","إِنَّ",["أَ�
 q("أي كلمة تنطق فيها اللام مشددة؟","مُعَلِّم",["لَعِبَ","لَبَن","قَلَم"],"In which word is Lam doubled?","مُعَلِّم",["لَعِبَ","لَبَن","قَلَم"]),
 q("أي كلمة تنطق فيها القاف مشددة؟","حَقّ",["قَلَم","قَمَر","قَرَأَ"],"In which word is Qaf doubled?","حَقّ",["قَلَم","قَمَر","قَرَأَ"]),
 q("ما علامة الحرف المشدد في المصحف؟","الشدة فوق الحرف",["الفتحة تحته","السكون فوقه فقط","التنوين"],"Where is the Shaddah sign placed?","Above the letter",["Below it","Only Sukoon above it","Tanween"])
+],
+  madd: [
+q("ما عدد حروف المد؟","ثلاثة أحرف",["حرفان","أربعة أحرف","خمسة أحرف"],"How many Madd letters are there?","Three letters",["Two letters","Four letters","Five letters"]),
+q("ما حروف المد الثلاثة؟","الألف والواو والياء",["الباء والتاء والثاء","الهمزة والهاء والعين","اللام والميم والنون"],"What are the three Madd letters?","Alif, Waw, and Yaa",["Baa, Taa, and Thaa","Hamza, Haa, and Ain","Laam, Meem, and Noon"]),
+q("متى تكون الألف حرف مد؟","إذا سبقها فتح",["إذا سبقها ضم","إذا سبقها كسر","إذا سبقها سكون"],"When is Alif a Madd letter?","When preceded by Fatha",["When preceded by Damma","When preceded by Kasra","When preceded by Sukoon"]),
+q("متى تكون الواو حرف مد؟","إذا كانت ساكنة وسبقها ضم",["إذا كانت مفتوحة","إذا كانت ساكنة وسبقها فتح","إذا كانت مضمومة"],"When is Waw a Madd letter?","When it is silent and preceded by Damma",["When it has Fatha","When silent and preceded by Fatha","When it has Damma"]),
+q("متى تكون الياء حرف مد؟","إذا كانت ساكنة وسبقها كسر",["إذا كانت مفتوحة","إذا كانت ساكنة وسبقها ضم","إذا كانت مكسورة"],"When is Yaa a Madd letter?","When it is silent and preceded by Kasra",["When it has Fatha","When silent and preceded by Damma","When it has Kasra"]),
+q("أي كلمة تحتوي على ألف مد؟","قَالَ",["قُلْ","قِيلَ","كَتَبَ"],"Which word contains Alif Madd?","قَالَ",["قُلْ","قِيلَ","كَتَبَ"]),
+q("أي كلمة تحتوي على واو مد؟","يَقُولُ",["يَوْمٌ","وَلَدٌ","وَقَفَ"],"Which word contains Waw Madd?","يَقُولُ",["يَوْمٌ","وَلَدٌ","وَقَفَ"]),
+q("أي كلمة تحتوي على ياء مد؟","قِيلَ",["قَالَ","قُلْ","كَتَبَ"],"Which word contains Yaa Madd?","قِيلَ",["قَالَ","قُلْ","كَتَبَ"]),
+q("ما الحركة التي تسبق ألف المد؟","الفتحة",["الضمة","الكسرة","السكون"],"Which vowel comes before Alif Madd?","Fatha",["Damma","Kasra","Sukoon"]),
+q("ما الحركة التي تسبق واو المد؟","الضمة",["الفتحة","الكسرة","السكون"],"Which vowel comes before Waw Madd?","Damma",["Fatha","Kasra","Sukoon"]),
+q("ما الحركة التي تسبق ياء المد؟","الكسرة",["الفتحة","الضمة","السكون"],"Which vowel comes before Yaa Madd?","Kasra",["Fatha","Damma","Sukoon"]),
+q("ما مقدار المد الطبيعي؟","حركتان",["حركة واحدة","أربع حركات","ست حركات"],"How long is natural Madd?","Two counts",["One count","Four counts","Six counts"]),
+q("أي كلمة فيها مد بالألف؟","بَابٌ",["بَيْتٌ","بُرْجٌ","بِنْتٌ"],"Which word has Alif Madd?","بَابٌ",["بَيْتٌ","بُرْجٌ","بِنْتٌ"]),
+q("أي كلمة فيها مد بالواو؟","نُورٌ",["نَيْلٌ","نَارٌ","نَهْرٌ"],"Which word has Waw Madd?","نُورٌ",["نَيْلٌ","نَارٌ","نَهْرٌ"]),
+q("أي كلمة فيها مد بالياء؟","فِيلٌ",["فَالٌ","فُولٌ","فَجْرٌ"],"Which word has Yaa Madd?","فِيلٌ",["فَالٌ","فُولٌ","فَجْرٌ"]),
+q("أي حرف مد يناسب الضمة؟","الواو",["الألف","الياء","الهمزة"],"Which Madd letter matches Damma?","Waw",["Alif","Yaa","Hamza"]),
+q("أي حرف مد يناسب الكسرة؟","الياء",["الألف","الواو","الباء"],"Which Madd letter matches Kasra?","Yaa",["Alif","Waw","Baa"]),
+q("أي حرف مد يناسب الفتحة؟","الألف",["الواو","الياء","الميم"],"Which Madd letter matches Fatha?","Alif",["Waw","Yaa","Meem"]),
+q("أي كلمة لا تحتوي على حرف مد؟","كَتَبَ",["قَالَ","نُورٌ","فِيلٌ"],"Which word has no Madd letter?","كَتَبَ",["قَالَ","نُورٌ","فِيلٌ"]),
+q("ما علامة حرف المد في النطق؟","إطالة الصوت بمقدار حركتين في المد الطبيعي",["تكرار الحرف","حذف الحركة السابقة","نطق الحرف بسرعة"],"What happens when pronouncing natural Madd?","The sound is extended for two counts",["The letter is repeated","The preceding vowel is removed","The letter is pronounced quickly"])
 ],
 };
 const words = {
