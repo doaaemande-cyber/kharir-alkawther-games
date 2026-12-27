@@ -875,6 +875,7 @@ function startGame(id){
       ...(bank.wordsIntermediate || []),
       ...(bank.wordsAdvanced || [])
     ];
+    
   } else {
     questions = [...(bank[id] || [])];
   }
