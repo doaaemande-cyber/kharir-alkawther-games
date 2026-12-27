@@ -133,3 +133,46 @@ main{max-width:1080px;margin:auto;padding:28px 20px 55px}.hero{background:linear
     display: none !important;
   }
 }
+
+/* Educational Challenge Wheel */
+#wheelArea {
+  text-align: center;
+  padding: 25px 15px;
+}
+
+.wheel-container {
+  background: #f7f3e9;
+  border: 2px solid #c8a65a;
+  border-radius: 20px;
+  padding: 25px 15px;
+  max-width: 450px;
+  margin: 20px auto;
+}
+
+.wheel-container h2 {
+  color: #101d35;
+}
+
+#wheelResult {
+  min-height: 35px;
+  margin: 15px 0;
+  color: #101d35;
+  font-weight: bold;
+}
+
+#spinWheel {
+  background: #101d35;
+  color: #c8a65a;
+  border: 2px solid #c8a65a;
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#spinWheel:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
