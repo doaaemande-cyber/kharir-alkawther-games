@@ -420,8 +420,7 @@ function getStudentLevel(){
   if(points >= 100) return "⭐ متقدم";
   return "🌱 مبتدئ";
 }
-const applauseAudio = new Audio("./applause.mp3");
-
+const applauseAudio = new Audio("./dragon-studio-crowd-cheer-and-applause-406644.mp3");
 function playApplause(){
   applauseAudio.currentTime = 0;
   applauseAudio.play().catch(() => {});
