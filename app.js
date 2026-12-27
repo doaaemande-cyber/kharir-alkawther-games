@@ -617,7 +617,7 @@ q("أي جملة تبدأ بفعل؟","نجح الطالب",["الطالب نا�
 q("أي جملة تبدأ باسم؟","الحديقة واسعة",["فتح الحارس الباب","يلعب أحمد","ذهب المسافر"],"Which sentence begins with a noun?","The garden is spacious",["The guard opened the door","Ahmed plays","The traveler went"]),
 q("ما نوع كلمة لن في جملة لن أهمل؟","حرف نصب",["اسم","فعل ماض","فعل أمر"],"What is لن in لن أهمل?","A subjunctive particle",["Noun","Past verb","Imperative verb"]),
 q("ما نوع كلمة يقرأ في جملة يقرأ الطالب؟","فعل مضارع",["اسم","فعل ماض","حرف"],"What is يقرأ in يقرأ الطالب?","Present verb",["Noun","Past verb","Particle"])
-]
+],
 grammarIntermediate: [
 q("ما عمل كان في الجملة الاسمية؟","ترفع المبتدأ وتنصب الخبر",["تنصب المبتدأ وترفع الخبر","ترفع المبتدأ والخبر","تنصب المبتدأ والخبر"],"What does Kana do to a nominal sentence?","It makes the subject nominative and the predicate accusative",["It makes the subject accusative and predicate nominative","It makes both nominative","It makes both accusative"]),
 q("ما إعراب كلمة الجو في جملة كان الجو معتدلًا؟","اسم كان مرفوع",["خبر كان منصوب","فاعل مرفوع","مفعول به منصوب"],"What is الجو in كان الجو معتدلًا?","Kana's nominative noun",["Kana's accusative predicate","Doer","Object"]),
