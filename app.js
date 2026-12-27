@@ -812,6 +812,7 @@ function shuffle(list){
 }
 function showDepartments(){
   $("departments").classList.remove("hidden");
+  $("wheelArea").classList.add("hidden");
   $("gameArea").classList.add("hidden");
   $("gameArea").innerHTML="";
   const grid=$("departmentGrid");
