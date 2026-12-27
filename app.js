@@ -903,6 +903,7 @@ function showGames(id){
 
 function startGame(id){
   game = id;
+  $("wheelArea").classList.add("hidden");
 
   if(!registerStudent()) return;
 
