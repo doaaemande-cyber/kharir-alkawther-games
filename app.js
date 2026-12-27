@@ -40,7 +40,9 @@ const games = {
     ["grammarIntermediate","النحو المتوسط","Intermediate Grammar"],
     ["grammarAdvanced","النحو المتقدم","Advanced Grammar"],
     ["grammar","تحدي النحو الشامل","Comprehensive Grammar Challenge"],
-    ["words","معاني الكلمات","Word Meanings"]
+    ["words","معاني الكلمات – مبتدئ","Word Meanings – Beginner"],
+    ["wordsIntermediate","معاني الكلمات – متوسط","Word Meanings – Intermediate"],
+    ["wordsAdvanced","معاني الكلمات – متقدم","Word Meanings – Advanced"]
   ],
   islamic:[
     ["belief","العقيدة","Islamic Beliefs"],
@@ -717,7 +719,63 @@ q("ما إعراب كلمة فوق في جملة الكتاب فوق المكت�
 q("ما نوع الأسلوب في جملة ليت الشباب يعود يومًا؟","تمن",["ترج","نداء","نفي"],"What is the style in ليت الشباب يعود يومًا?","Wish",["Hope","Vocative","Negation"]),
 q("ما نوع الأسلوب في جملة هل يستوي المجتهد والمهمل؟","استفهام",["نداء","تعجب","استثناء"],"What is the style in هل يستوي المجتهد والمهمل?","Question",["Vocative","Exclamation","Exception"]),
 q("ما إعراب كلمة المجتهد في جملة إنما ينجح المجتهد؟","فاعل مرفوع",["اسم إن منصوب","مفعول به منصوب","خبر إن مرفوع"],"What is المجتهد in إنما ينجح المجتهد?","Nominative doer",["Inna's accusative noun","Object","Inna's predicate"])
+], 
+words: [
+q("ما معنى كلمة سعيد؟","فرحان",["حزين","غاضب","متعب"],"What does happy mean?","Joyful",["Sad","Angry","Tired"]),
+q("ما مرادف كلمة جميل؟","حسن",["قبيح","طويل","صغير"],"What is a synonym of beautiful?","Pretty",["Ugly","Tall","Small"]),
+q("ما مضاد كلمة كبير؟","صغير",["ضخم","عظيم","واسع"],"What is the opposite of big?","Small",["Huge","Great","Wide"]),
+q("ما جمع كلمة كتاب؟","كتب",["كاتب","مكتبة","كتابات"],"What is the plural of book?","Books",["Writer","Library","Writings"]),
+q("ما مفرد كلمة أشجار؟","شجرة",["شجيرة","أغصان","ثمار"],"What is the singular of trees?","Tree",["Bush","Branches","Fruits"]),
+q("ما مضاد كلمة قريب؟","بعيد",["مجاور","ملاصق","مقارب"],"What is the opposite of near?","Far",["Adjacent","Close","Nearby"]),
+q("ما معنى كلمة يساعد؟","يعين",["يؤذي","يمنع","يهمل"],"What does help mean?","Assist",["Hurt","Prevent","Neglect"]),
+q("ما مرادف كلمة سريع؟","عاجل",["بطيء","هادئ","ثقيل"],"What is a synonym of fast?","Quick",["Slow","Calm","Heavy"]),
+q("ما مؤنث كلمة معلم؟","معلمة",["معلمون","تعليم","معلوم"],"What is the feminine of male teacher?","Female teacher",["Teachers","Teaching","Known"]),
+q("ما جمع كلمة قلم؟","أقلام",["قلمان","قلمون","قلمات"],"What is the plural of pen?","Pens",["Two pens","Penoun","Penats"]),
+q("ما مضاد كلمة نظيف؟","متسخ",["جميل","مرتب","لامع"],"What is the opposite of clean?","Dirty",["Beautiful","Tidy","Shiny"]),
+q("ما معنى كلمة شجاع؟","جريء",["خائف","ضعيف","كسول"],"What does brave mean?","Courageous",["Afraid","Weak","Lazy"]),
+q("ما مرادف كلمة منزل؟","بيت",["طريق","مدرسة","حديقة"],"What is a synonym of home?","House",["Road","School","Garden"]),
+q("ما جمع كلمة زهرة؟","زهور",["زاهر","زهرتان","زهرية"],"What is the plural of flower?","Flowers",["Blooming","Two flowers","Floral"]),
+q("ما مضاد كلمة فرح؟","حزن",["سرور","بهجة","سعادة"],"What is the opposite of joy?","Sadness",["Happiness","Delight","Gladness"]),
+q("ما معنى كلمة أمين؟","صادق ويحفظ الأمانة",["كثير الكلام","سريع الغضب","ضعيف الجسم"],"What does trustworthy mean?","Honest and reliable",["Talkative","Quick-tempered","Physically weak"]),
+q("ما مفرد كلمة طلاب؟","طالب",["طالبة","طلب","مطلوب"],"What is the singular of students?","Student",["Female student","Request","Requested"]),
+q("ما مرادف كلمة هادئ؟","ساكن",["صاخب","مزعج","غاضب"],"What is a synonym of calm?","Quiet",["Noisy","Annoying","Angry"]),
+q("ما مضاد كلمة قوي؟","ضعيف",["متين","شديد","صلب"],"What is the opposite of strong?","Weak",["Sturdy","Severe","Solid"]),
+q("ما معنى كلمة يبتسم؟","يظهر السرور على وجهه",["يبكي","يصرخ","يغضب"],"What does smile mean?","Shows happiness on the face",["Cries","Shouts","Gets angry"])
 ],
+wordsIntermediate: [
+q("ما مرادف كلمة يؤازر؟","يساند",["يعارض","يهمل","يبتعد"],"What is a synonym of support?","Support",["Oppose","Neglect","Move away"]),
+q("ما مضاد كلمة التواضع؟","الكبر",["الحياء","الكرم","الصبر"],"What is the opposite of humility?","Arrogance",["Modesty","Generosity","Patience"]),
+q("ما معنى كلمة يترقب؟","ينتظر",["يرفض","ينسى","يهرب"],"What does anticipate mean?","Wait for",["Reject","Forget","Escape"]),
+q("ما جمع كلمة فضيلة؟","فضائل",["فضيلون","فضيلتان","فضيلات"],"What is the plural of virtue?","Virtues",["Virtue people","Two virtues","Virtuesses"]),
+q("ما مفرد كلمة مصابيح؟","مصباح",["صبح","مصبحة","مصابيحان"],"What is the singular of lamps?","Lamp",["Morning","Lamp holder","Two lamps"]),
+q("ما مرادف كلمة ناصع؟","مشرق",["مظلم","باهت","غامض"],"What is a synonym of bright?","Radiant",["Dark","Faded","Vague"]),
+q("ما مضاد كلمة الإقدام؟","الإحجام",["الشجاعة","الجرأة","العزم"],"What is the opposite of boldness?","Hesitation",["Courage","Bravery","Determination"]),
+q("ما معنى كلمة يزدهر؟","ينمو ويتقدم",["يتراجع","يذبل","يتوقف"],"What does flourish mean?","Grow and prosper",["Decline","Wither","Stop"]),
+q("ما مرادف كلمة وجيز؟","مختصر",["مطول","غامض","معقد"],"What is a synonym of brief?","Concise",["Lengthy","Vague","Complex"]),
+q("ما مضاد كلمة شاسع؟","ضيق",["واسع","فسيح","ممتد"],"What is the opposite of vast?","Narrow",["Wide","Spacious","Extended"]),
+q("ما معنى كلمة يحدوه الأمل؟","يدفعه الأمل",["يمنعه الخوف","يصيبه اليأس","يشتته القلق"],"What does hope inspire him mean?","Hope motivates him",["Fear prevents him","Despair affects him","Anxiety distracts him"]),
+q("ما جمع كلمة مبدأ؟","مبادئ",["مبدأون","مبدآن","مبدئات"],"What is the plural of principle?","Principles",["Principle people","Two principles","Principless"]),
+q("ما مرادف كلمة رصين؟","متين ومحكم",["ضعيف","سطحي","مضطرب"],"What is a synonym of solid?","Strong and sound",["Weak","Superficial","Unstable"]),
+q("ما مضاد كلمة الإنصاف؟","الظلم",["العدل","القسط","الحق"],"What is the opposite of fairness?","Injustice",["Justice","Equity","Truth"]),
+q("ما معنى كلمة يتفانى؟","يبذل أقصى جهده",["يتكاسل","يتراجع","يتردد"],"What does devote oneself mean?","Give one's utmost effort",["Be lazy","Retreat","Hesitate"])
+],
+wordsAdvanced: [
+q("ما معنى كلمة أريب؟","ذكي وفطن",["غافل","ضعيف","متردد"],"What does astute mean?","Clever and perceptive",["Unaware","Weak","Hesitant"]),
+q("ما مرادف كلمة دؤوب؟","مواظب ومجتهد",["كسول","متقاعس","متردد"],"What is a synonym of diligent?","Persistent and hardworking",["Lazy","Negligent","Hesitant"]),
+q("ما مضاد كلمة الوغى؟","السلم",["الحرب","القتال","الصراع"],"What is the opposite of battle?","Peace",["War","Combat","Conflict"]),
+q("ما معنى كلمة أضنى؟","أتعب وأرهق",["أراح","أسعد","قوى"],"What does exhaust mean?","Tire and weary",["Comfort","Gladden","Strengthen"]),
+q("ما مرادف كلمة سؤدد؟","مجد وشرف",["ذل","هوان","ضعف"],"What is a synonym of nobility?","Glory and honor",["Humiliation","Disgrace","Weakness"]),
+q("ما مضاد كلمة جلي؟","غامض",["واضح","ظاهر","بين"],"What is the opposite of clear?","Vague",["Obvious","Visible","Evident"]),
+q("ما معنى كلمة يذود؟","يدافع ويحمي",["يهمل","يهاجم","يتخلى"],"What does defend mean?","Protect and guard",["Neglect","Attack","Abandon"]),
+q("ما مرادف كلمة أناة؟","تؤدة وتريث",["عجلة","تهور","غضب"],"What is a synonym of deliberation?","Patience and carefulness",["Haste","Recklessness","Anger"]),
+q("ما مضاد كلمة الإباء؟","الذل",["العزة","الكرامة","الشموخ"],"What is the opposite of dignity?","Humiliation",["Pride","Honor","Loftiness"]),
+q("ما معنى كلمة نزر؟","قليل",["كثير","وفير","غزير"],"What does scant mean?","Little",["Much","Abundant","Plentiful"]),
+q("ما مرادف كلمة سغب؟","جوع",["شبع","عطش","تعب"],"What is a synonym of hunger?","Hunger",["Fullness","Thirst","Fatigue"]),
+q("ما مضاد كلمة خمول؟","نشاط",["كسل","فتور","ضعف"],"What is the opposite of inactivity?","Activity",["Laziness","Lethargy","Weakness"]),
+q("ما معنى كلمة استبان؟","اتضح وظهر",["اختفى","التبس","تغير"],"What does become clear mean?","Become evident",["Disappear","Become confused","Change"]),
+q("ما مرادف كلمة أوجز؟","اختصر",["أطال","أسهب","كرر"],"What is a synonym of summarize?","Condense",["Lengthen","Elaborate","Repeat"]),
+q("ما معنى كلمة حصيف؟","راجح العقل",["طائش","ساذج","غافل"],"What does prudent mean?","Sound in judgment",["Reckless","Naive","Unaware"])
+]
 };
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختار لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
