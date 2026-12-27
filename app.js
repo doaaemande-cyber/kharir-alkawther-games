@@ -825,7 +825,7 @@ function showDepartments(){
     b.innerHTML=`<span class="dept-icon">${s.icon}</span><span>${s[lang]}</span>`;
     b.onclick=()=>showGames(s.id);
     grid.appendChild(b);
-  )};
+    });
   save();
 }
 
@@ -898,7 +898,6 @@ function showGames(id){
       setTimeout(() => {
         startGame(selected[0]);
       }, 1500);
-
     }, 4100);
   };
 }
