@@ -793,7 +793,6 @@ function showGames(id){
 function startGame(id){
   game=id;
   if(!registerStudent()) return;
-
   if(id==="tajweed"){
     questions=[
       ...(bank.noon || []),
