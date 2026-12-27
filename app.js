@@ -800,6 +800,16 @@ function startGame(id){
       ...(bank.meem || []),
       ...(bank.madd || []),
       ...(bank.qalqalah || [])
+if(id === "grammar"){
+  questions = [
+    ...(bank.grammarBeginner || []),
+    ...(bank.grammarIntermediate || []),
+    ...(bank.grammarAdvanced || [])
+  ];
+} else {
+  questions = bank[id] || [];
+}
+    
     ];
   }else{questions = id === "qalqalah" ? [...(bank.qalqalah || [])] : [...(bank[id] || [])];
   }
