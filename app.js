@@ -43,6 +43,7 @@ const games = {
     ["words","معاني الكلمات – مبتدئ","Word Meanings – Beginner"],
     ["wordsIntermediate","معاني الكلمات – متوسط","Word Meanings – Intermediate"],
     ["wordsAdvanced","معاني الكلمات – متقدم","Word Meanings – Advanced"]
+    ["wordsChallenge","تحدي معاني الكلمات الشامل","Comprehensive Word Meanings Challenge"]
   ],
   islamic:[
     ["belief","العقيدة","Islamic Beliefs"],
@@ -862,18 +863,20 @@ function startGame(id){
       ...(bank.qalqalah || [])
     ];
 
-  } else if(id === "grammar"){
-
+    } else if(id === "grammar"){
     questions = [
       ...(bank.grammarBeginner || []),
       ...(bank.grammarIntermediate || []),
       ...(bank.grammarAdvanced || [])
     ];
-
+  } else if(id === "wordsChallenge"){
+    questions = [
+      ...(bank.words || []),
+      ...(bank.wordsIntermediate || []),
+      ...(bank.wordsAdvanced || [])
+    ];
   } else {
-
     questions = [...(bank[id] || [])];
-
   }
 
   if(!questions.length){
