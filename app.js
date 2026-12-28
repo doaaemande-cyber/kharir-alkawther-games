@@ -859,7 +859,12 @@ q("ما الماء الذي يصح التطهر به؟","الماء الطهور
 q("ما المقصود بالحدث الأصغر؟","ما يوجب الوضوء",["ما يوجب الزكاة","ما يوجب الصيام","ما يوجب الحج"],"What is minor ritual impurity?","A state that requires ablution",["A state that requires Zakat","A state that requires fasting","A state that requires Hajj"]),
 q("ما الذي يرفع الحدث الأصغر؟","الوضوء",["الصدقة","الصيام","الأذان"],"What removes minor ritual impurity?","Wudu (ablution)",["Charity","Fasting","The call to prayer"]),
 q("ما المقصود بالحدث الأكبر؟","ما يوجب الغسل",["ما يوجب الوضوء فقط","ما يوجب السجود","ما يوجب التيمم دائمًا"],"What is major ritual impurity?","A state that requires Ghusl",["A state that requires only Wudu","A state that requires prostration","A state that always requires Tayammum"])
-]
+],
+  q("ما حكم الوضوء للصلاة؟","واجب",["مستحب فقط","مباح","مكروه"],"What is the ruling on performing Wudu for prayer?","Obligatory",["Merely recommended","Permissible","Disliked"]),
+q("ما عدد فروض الوضوء؟","ستة فروض",["أربعة فروض","خمسة فروض","ثمانية فروض"],"How many obligatory acts are there in Wudu?","Six",["Four","Five","Eight"]),
+q("ما أول فرض من فروض الوضوء؟","النية",["غسل القدمين","مسح الرأس","غسل اليدين"],"What is the first obligatory act of Wudu?","Intention",["Washing the feet","Wiping the head","Washing the hands"]),
+q("ما العضو الذي يجب غسله إلى المرفقين؟","اليدان",["القدمان","الرأس","الوجه"],"Which body part must be washed up to the elbows?","The arms",["The feet","The head","The face"]),
+q("ما حكم غسل الوجه في الوضوء؟","فرض",["سنة","مباح","مكروه"],"What is the ruling on washing the face in Wudu?","Obligatory",["Sunnah","Permissible","Disliked"])
 };
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختار لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
