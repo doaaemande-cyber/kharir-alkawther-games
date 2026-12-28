@@ -50,7 +50,7 @@ const games = {
   ["beliefIntermediate","العقيدة للمتوسط","Intermediate Islamic Beliefs"],
   ["beliefAdvanced","العقيدة للمتقدم","Advanced Islamic Beliefs"],
   ["worship","العبادات","Worship"]
-]
+],
   languages:[
     ["english","مفردات الإنجليزية","English Vocabulary"],
     ["translation","تحدي الترجمة","Translation Challenge"]
