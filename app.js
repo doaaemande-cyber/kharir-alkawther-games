@@ -49,6 +49,7 @@ const games = {
   ["beliefBeginner","العقيدة للمبتدئين","Beginner Islamic Beliefs"],
   ["beliefIntermediate","العقيدة للمتوسط","Intermediate Islamic Beliefs"],
   ["beliefAdvanced","العقيدة للمتقدم","Advanced Islamic Beliefs"],
+  ["beliefChallenge","تحدي العقيدة الشامل","Comprehensive Aqeedah Challenge"],
   ["worship","العبادات","Worship"]
 ],
   languages:[
@@ -996,6 +997,12 @@ function startGame(id){
       ...(bank.words || []),
       ...(bank.wordsIntermediate || []),
       ...(bank.wordsAdvanced || [])
+    ];
+    } else if(id === "beliefChallenge"){
+    questions = [
+      ...(bank.beliefBeginner || []),
+      ...(bank.beliefIntermediate || []),
+      ...(bank.beliefAdvanced || [])
     ];
 
   } else {
