@@ -50,6 +50,13 @@ const games = {
   ["beliefIntermediate","العقيدة للمتوسط","Intermediate Islamic Beliefs"],
   ["beliefAdvanced","العقيدة للمتقدم","Advanced Islamic Beliefs"],
   ["beliefChallenge","تحدي العقيدة الشامل","Comprehensive Aqeedah Challenge"],
+  ["purification","فقه الطهارة","Fiqh of Purification"],
+  ["prayer","فقه الصلاة","Fiqh of Prayer"],
+  ["fasting","فقه الصيام","Fiqh of Fasting"],
+  ["zakat","فقه الزكاة","Fiqh of Zakat"],
+  ["hajj","فقه الحج والعمرة","Fiqh of Hajj and Umrah"],
+  ["transactions","فقه المعاملات","Fiqh of Transactions"],
+  ["fiqhChallenge","التحدي الفقهي الشامل","Comprehensive Fiqh Challenge"],
   ["worship","العبادات","Worship"]
 ],
   languages:[
