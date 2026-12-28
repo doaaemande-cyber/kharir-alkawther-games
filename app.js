@@ -778,7 +778,7 @@ q("ما مضاد كلمة خمول؟","نشاط",["كسل","فتور","ضعف"],
 q("ما معنى كلمة استبان؟","اتضح وظهر",["اختفى","التبس","تغير"],"What does become clear mean?","Become evident",["Disappear","Become confused","Change"]),
 q("ما مرادف كلمة أوجز؟","اختصر",["أطال","أسهب","كرر"],"What is a synonym of summarize?","Condense",["Lengthen","Elaborate","Repeat"]),
 q("ما معنى كلمة حصيف؟","راجح العقل",["طائش","ساذج","غافل"],"What does prudent mean?","Sound in judgment",["Reckless","Naive","Unaware"])
-]  
+],  
 beliefBeginner: [
 q("ما معنى الإيمان بالله؟","التصديق بوجود الله وربوبيته وألوهيته وأسمائه وصفاته",["الإيمان بالملائكة فقط","الإيمان بالرسل فقط","معرفة أسماء الله دون عبادته"],"What does belief in Allah mean?","Believing in Allah's existence, lordship, divinity, names and attributes",["Believing only in angels","Believing only in messengers","Knowing Allah's names without worshipping Him"]),
 q("كم عدد أركان الإيمان؟","ستة",["خمسة","أربعة","سبعة"],"How many pillars of faith are there?","Six",["Five","Four","Seven"]),
