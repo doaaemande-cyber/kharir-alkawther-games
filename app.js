@@ -46,9 +46,11 @@ const games = {
     ["wordsChallenge","تحدي معاني الكلمات الشامل","Comprehensive Word Meanings Challenge"]
   ],
   islamic:[
-    ["belief","العقيدة","Islamic Beliefs"],
-    ["worship","العبادات","Worship"]
-  ],
+  ["beliefBeginner","العقيدة للمبتدئين","Beginner Islamic Beliefs"],
+  ["beliefIntermediate","العقيدة للمتوسط","Intermediate Islamic Beliefs"],
+  ["beliefAdvanced","العقيدة للمتقدم","Advanced Islamic Beliefs"],
+  ["worship","العبادات","Worship"]
+]
   languages:[
     ["english","مفردات الإنجليزية","English Vocabulary"],
     ["translation","تحدي الترجمة","Translation Challenge"]
@@ -776,7 +778,73 @@ q("ما مضاد كلمة خمول؟","نشاط",["كسل","فتور","ضعف"],
 q("ما معنى كلمة استبان؟","اتضح وظهر",["اختفى","التبس","تغير"],"What does become clear mean?","Become evident",["Disappear","Become confused","Change"]),
 q("ما مرادف كلمة أوجز؟","اختصر",["أطال","أسهب","كرر"],"What is a synonym of summarize?","Condense",["Lengthen","Elaborate","Repeat"]),
 q("ما معنى كلمة حصيف؟","راجح العقل",["طائش","ساذج","غافل"],"What does prudent mean?","Sound in judgment",["Reckless","Naive","Unaware"])
-]
+]  
+beliefBeginner: [
+q("ما معنى الإيمان بالله؟","التصديق بوجود الله وربوبيته وألوهيته وأسمائه وصفاته",["الإيمان بالملائكة فقط","الإيمان بالرسل فقط","معرفة أسماء الله دون عبادته"],"What does belief in Allah mean?","Believing in Allah's existence, lordship, divinity, names and attributes",["Believing only in angels","Believing only in messengers","Knowing Allah's names without worshipping Him"]),
+q("كم عدد أركان الإيمان؟","ستة",["خمسة","أربعة","سبعة"],"How many pillars of faith are there?","Six",["Five","Four","Seven"]),
+q("ما أول أركان الإيمان؟","الإيمان بالله",["الإيمان بالكتب","الإيمان بالرسل","الإيمان باليوم الآخر"],"What is the first pillar of faith?","Belief in Allah",["Books","Messengers","The Last Day"]),
+q("من خلق السماوات والأرض؟","الله سبحانه وتعالى",["الملائكة","البشر","الأنبياء"],"Who created the heavens and the earth?","Allah Almighty",["Angels","Humans","Prophets"]),
+q("ما معنى توحيد الربوبية؟","إفراد الله بأفعاله كالخلق والرزق والتدبير",["عبادة الملائكة","الإيمان بالكتب فقط","محبة الصالحين"],"What is Tawheed of Lordship?","Believing Allah alone creates, provides and controls",["Worshipping angels","Believing only in books","Loving righteous people"]),
+q("ما معنى توحيد الألوهية؟","إفراد الله بالعبادة",["الإيمان بالملائكة","الإقرار بوجود الخالق فقط","معرفة أسماء الأنبياء"],"What is Tawheed of Worship?","Worshipping Allah alone",["Believing in angels","Only acknowledging a Creator","Knowing prophets' names"]),
+q("كم عدد أركان الإسلام؟","خمسة",["ستة","أربعة","سبعة"],"How many pillars of Islam are there?","Five",["Six","Four","Seven"]),
+q("من خاتم الأنبياء والمرسلين؟","محمد صلى الله عليه وسلم",["موسى عليه السلام","عيسى عليه السلام","إبراهيم عليه السلام"],"Who is the final prophet and messenger?","Muhammad, peace be upon him",["Moses","Jesus","Abraham"]),
+q("ما الكتاب الذي أنزله الله على محمد صلى الله عليه وسلم؟","القرآن الكريم",["التوراة","الإنجيل","الزبور"],"Which book was revealed to Muhammad?","The Noble Quran",["Torah","Gospel","Psalms"]),
+q("من الملك الموكل بالوحي؟","جبريل عليه السلام",["ميكائيل عليه السلام","إسرافيل عليه السلام","ملك الموت"],"Which angel is responsible for revelation?","Jibreel",["Mikail","Israfil","Angel of Death"]),
+q("ما اسم اليوم الذي يبعث فيه الناس للحساب؟","يوم القيامة",["يوم الجمعة","يوم عرفة","يوم العيد"],"What is the day people are resurrected for judgment called?","The Day of Resurrection",["Friday","Arafah Day","Eid"]),
+q("ما معنى الإيمان بالقدر؟","الإيمان بأن كل شيء بعلم الله وتقديره",["أن الإنسان يعلم الغيب","أن الأحداث تقع بلا علم الله","أن الملائكة تدبر الكون استقلالا"],"What does belief in divine decree mean?","Believing everything occurs by Allah's knowledge and decree",["Humans know the unseen","Events occur without Allah's knowledge","Angels independently control the universe"]),
+q("ما العبادة التي لا يجوز صرفها لغير الله؟","الدعاء",["طلب المساعدة من إنسان في أمر يقدر عليه","التعاون","التعلم"],"Which act of worship must be directed only to Allah?","Supplication",["Asking a person for ordinary help","Cooperation","Learning"]),
+q("ما ضد التوحيد؟","الشرك",["الإخلاص","الإيمان","الطاعة"],"What is the opposite of monotheism?","Shirk",["Sincerity","Faith","Obedience"]),
+q("من هم الملائكة؟","عباد مكرمون خلقهم الله من نور",["بشر صالحون","جن مؤمنون","أنبياء"],"Who are the angels?","Honored servants created by Allah from light",["Righteous humans","Believing jinn","Prophets"]),
+q("ما واجب المسلم تجاه القرآن الكريم؟","الإيمان به وتلاوته والعمل به",["هجره","قراءته دون احترام","استبداله بكتب أخرى"],"What is a Muslim's duty towards the Quran?","Believe in it, recite it and act upon it",["Abandon it","Read it without respect","Replace it with other books"]),
+q("ما معنى الإخلاص في العبادة؟","أن تكون العبادة لله وحده",["طلب مدح الناس","العبادة من أجل الشهرة","ترك العبادة"],"What does sincerity in worship mean?","Worshipping Allah alone",["Seeking people's praise","Worshipping for fame","Abandoning worship"]),
+q("هل يعلم الغيب استقلالا عن الله أحد؟","لا، الغيب لا يعلمه إلا الله",["نعم، كل إنسان","نعم، الملائكة من تلقاء أنفسهم","نعم، كل صالح"],"Does anyone independently know the unseen?","No, only Allah knows the unseen",["Yes, every human","Yes, angels by themselves","Yes, every righteous person"]),
+q("ما موقف المسلم من جميع رسل الله؟","الإيمان بهم جميعا",["الإيمان ببعضهم وإنكار بعضهم","الإيمان بآخرهم فقط","عدم الإيمان بهم"],"What should a Muslim believe about Allah's messengers?","Believe in all of them",["Believe in some and reject others","Believe only in the last one","Reject them"]),
+q("ما الغاية من خلق الجن والإنس؟","عبادة الله",["جمع المال","التفاخر","العيش دون تكليف"],"What is the purpose of creating jinn and humans?","To worship Allah",["Collecting wealth","Boasting","Living without responsibility"])
+],
+beliefIntermediate: [
+q("ما الفرق بين توحيد الربوبية وتوحيد الألوهية؟","الربوبية إفراد الله بأفعاله والألوهية إفراده بالعبادة",["لا فرق بينهما","الربوبية خاصة بالملائكة","الألوهية خاصة بالإيمان بالكتب"],"What is the difference between Tawheed of Lordship and Worship?","Lordship affirms Allah's actions, while Worship directs all worship to Him alone",["There is no difference","Lordship concerns angels only","Worship concerns belief in books only"]),
+q("ما المقصود بأسماء الله الحسنى؟","الأسماء التي سمى الله بها نفسه ودلت على كماله",["أسماء يختارها الناس لله","أسماء الملائكة","أسماء الأنبياء"],"What are Allah's Beautiful Names?","The names Allah has given Himself, indicating His perfection",["Names people invent for Allah","Names of angels","Names of prophets"]),
+q("ما معنى الإيمان بالكتب السماوية؟","التصديق بأن الله أنزل كتبا على رسله لهداية الناس",["الإيمان بكتاب واحد فقط","اعتبارها من تأليف البشر","الإيمان بالكتب دون الرسل"],"What does belief in the revealed books mean?","Believing Allah revealed books to guide people through His messengers",["Believing in only one book","Considering them human writings","Believing in books but not messengers"]),
+q("أي الكتب السماوية أنزل على موسى عليه السلام؟","التوراة",["الإنجيل","الزبور","القرآن"],"Which revealed book was given to Moses?","The Torah",["The Gospel","The Psalms","The Quran"]),
+q("أي الكتب السماوية أنزل على عيسى عليه السلام؟","الإنجيل",["التوراة","الزبور","القرآن"],"Which revealed book was given to Jesus?","The Gospel",["The Torah","The Psalms","The Quran"]),
+q("ما وظيفة الملائكة الكرام؟","تنفيذ ما يأمرهم الله به",["التصرف في الكون استقلالا","معرفة الغيب من أنفسهم","مخالفة أوامر الله"],"What is the role of the honored angels?","They carry out what Allah commands them",["They independently control the universe","They know the unseen by themselves","They disobey Allah"]),
+q("من الملك الموكل بالنفخ في الصور؟","إسرافيل عليه السلام",["جبريل عليه السلام","ميكائيل عليه السلام","مالك خازن النار"],"Which angel is entrusted with blowing the Trumpet?","Israfil",["Jibreel","Mikail","Malik, the keeper of Hell"]),
+q("ما المقصود بالبعث؟","إحياء الله الموتى وإخراجهم من قبورهم",["نزول المطر","خلق الملائكة","انتهاء الحياة الدنيا فقط"],"What does resurrection mean?","Allah bringing the dead back to life and raising them from their graves",["Rainfall","Creation of angels","Only the end of worldly life"]),
+q("ما المقصود بالحساب يوم القيامة؟","عرض أعمال العباد ومحاسبتهم عليها",["معرفة الأنساب","حساب الأموال في الدنيا","توزيع الأرزاق"],"What is the reckoning on the Day of Judgment?","The presentation and assessment of people's deeds",["Learning family lineages","Calculating worldly wealth","Distributing provisions"]),
+q("ما معنى الإيمان بالجنة والنار؟","التصديق بأنهما من دار الجزاء التي أعدها الله",["اعتبارهما رمزين فقط","إنكار وجودهما","أنهما من أمور الدنيا"],"What does belief in Paradise and Hell mean?","Believing they are part of the Hereafter prepared by Allah",["Treating them only as symbols","Denying their existence","Believing they belong to this world"]),
+q("ما معنى الإيمان بالرسل؟","التصديق بأن الله أرسل رسلا لهداية الناس",["الإيمان ببعضهم فقط","اعتبارهم ملوكا","أنهم يعلمون الغيب استقلالا"],"What does belief in the messengers mean?","Believing Allah sent messengers to guide people",["Believing in only some of them","Considering them kings","Believing they independently know the unseen"]),
+q("ما واجب المسلم تجاه الأنبياء والرسل؟","محبتهم وتصديقهم واحترامهم والإيمان بهم جميعا",["التفريق بينهم في أصل الإيمان","الغلو فيهم وعبادتهم","إنكار بعضهم"],"What is a Muslim's duty towards prophets and messengers?","To love, believe in and respect all of them",["Rejecting some of them","Exaggerating their status and worshipping them","Denying some of them"]),
+q("ما معنى الإيمان بالقدر خيره وشره؟","الإيمان بأن ما يقع لا يخرج عن علم الله ومشيئته وتقديره",["أن الإنسان مجبور ولا اختيار له مطلقا","أن الأحداث تقع بلا تقدير","أن الإنسان يعلم ما سيحدث"],"What does belief in divine decree mean?","Believing that events occur within Allah's knowledge, will and decree",["Humans have absolutely no choice","Events happen without decree","Humans know the future"]),
+q("هل يتعارض الإيمان بالقدر مع مسؤولية الإنسان عن أفعاله؟","لا، فالإنسان له إرادة واختيار ويحاسب على عمله",["نعم، فلا مسؤولية على الإنسان","نعم، لأن الإنسان لا يختار شيئا","لا يحاسب الإنسان على أعماله"],"Does belief in divine decree conflict with human responsibility?","No, humans have will and choice and are accountable for their actions",["Yes, humans have no responsibility","Yes, humans choose nothing","Humans are not accountable"]),
+q("ما معنى الشرك الأكبر؟","صرف عبادة لغير الله",["الوقوع في خطأ لغوي","نسيان أمر مباح","ترك عادة اجتماعية"],"What is major shirk?","Directing an act of worship to other than Allah",["Making a language mistake","Forgetting something permissible","Leaving a social custom"]),
+q("ما المقصود بالرياء؟","أن يعمل الإنسان العبادة ليراه الناس ويمدحوه",["الإخلاص لله","تعليم الناس الخير","إخفاء الصدقة"],"What is showing off in worship?","Performing worship to be seen and praised by people",["Sincerity to Allah","Teaching people good","Giving charity privately"]),
+q("ما معنى الإيمان باليوم الآخر؟","التصديق بكل ما أخبر الله به مما يكون بعد الموت",["الإيمان بالحياة الدنيا فقط","الإيمان بالملائكة فقط","الإيمان بالكتب فقط"],"What does belief in the Last Day mean?","Believing in all that Allah has revealed about what happens after death",["Belief only in worldly life","Belief only in angels","Belief only in books"]),
+q("ما المقصود بالشفاعة يوم القيامة؟","طلب الخير للغير بإذن الله ورضاه",["الشفاعة دون إذن الله","الاستغناء عن رحمة الله","تغيير حكم الله"],"What is intercession on the Day of Judgment?","Seeking good for another by Allah's permission and approval",["Intercession without Allah's permission","Having no need for Allah's mercy","Changing Allah's judgment"]),
+q("ما أثر الإيمان بأسماء الله وصفاته؟","زيادة محبة الله وتعظيمه ومراقبته",["الاستغناء عن العبادة","ترك الدعاء","الغرور على الناس"],"What is an effect of believing in Allah's names and attributes?","It increases love, reverence and awareness of Allah",["Abandoning worship","Leaving supplication","Being arrogant towards people"]),
+q("ما معنى الإحسان في العبادة؟","أن تعبد الله كأنك تراه فإن لم تكن تراه فإنه يراك",["أن يراك الناس وأنت تتعبد","أن تكثر الكلام عن العبادة","أن تترك العمل"],"What does excellence in worship mean?","To worship Allah as though you see Him, knowing He sees you",["To be seen by people while worshipping","To talk often about worship","To abandon deeds"])
+],
+beliefAdvanced: [
+q("ما دلالة قوله تعالى: (الله خالق كل شيء)؟","إثبات أن الله خالق جميع المخلوقات",["أن المخلوقات تخلق نفسها","أن الملائكة تخلق الكون","أن الخلق لا يحتاج إلى خالق"],"What does the verse 'Allah is the Creator of all things' indicate?","Allah is the Creator of all created things",["Creation creates itself","Angels create the universe","Creation needs no Creator"]),
+q("ما العلاقة بين توحيد الأسماء والصفات وتوحيد الربوبية؟","كلاهما يتعلق بإثبات كمال الله وربوبيته مع اختلاف جهة الدلالة",["هما شيء واحد تماما","لا علاقة بينهما","الأسماء والصفات خاصة بالرسل"],"What is the relationship between Tawheed of Names and Attributes and Lordship?","Both affirm Allah's perfection and lordship, though from different perspectives",["They are exactly identical","They are unrelated","Names and attributes concern only messengers"]),
+q("ما معنى الإيمان بأسماء الله وصفاته كما وردت في الوحي؟","إثبات ما أثبته الله لنفسه وما أثبته له رسوله دون تحريف أو تعطيل أو تكييف أو تمثيل",["تأويل كل صفة بلا دليل","تشبيه صفات الله بصفات المخلوقين","إنكار جميع الصفات"],"What does believing in Allah's names and attributes as revealed mean?","Affirming what Allah and His Messenger affirmed without distortion, denial, asking how, or likening Him to creation",["Interpreting every attribute without evidence","Comparing Allah's attributes to creation","Denying all attributes"]),
+q("ما معنى قوله تعالى: (ليس كمثله شيء)؟","تنزيه الله عن مماثلة المخلوقات",["أن الله لا يسمع ولا يبصر","أن صفات الله كصفات البشر","أن الله يشبه الملائكة"],"What does 'There is nothing like unto Him' mean?","Allah is unlike any of His creation",["Allah does not hear or see","Allah's attributes are like humans'","Allah resembles angels"]),
+q("لماذا أرسل الله الرسل؟","لدعوة الناس إلى توحيده وعبادته وبيان شرعه",["لجمع الأموال","لإخبار الناس بكل تفاصيل الغيب","لإلغاء مسؤولية الإنسان"],"Why did Allah send messengers?","To call people to His oneness and worship and explain His guidance",["To collect wealth","To reveal every detail of the unseen","To remove human responsibility"]),
+q("ما المقصود بالوحي؟","إعلام الله من اصطفى من عباده بما شاء من هداية وشرع",["كل خاطر يخطر للإنسان","معرفة الغيب بالتجربة","التنبؤ بالمستقبل"],"What is revelation?","Allah conveying guidance and law to whom He chooses among His servants",["Every thought a person has","Knowing the unseen through experiments","Predicting the future"]),
+q("ما وجه دلالة ختم النبوة بمحمد صلى الله عليه وسلم؟","أنه لا نبي بعده",["أن رسالته لقومه فقط","أن الشرائع السابقة لم تكن من الله","أن الناس لا يحتاجون إلى هداية"],"What does the finality of prophethood with Muhammad mean?","There is no prophet after him",["His message was only for his people","Previous laws were not from Allah","People no longer need guidance"]),
+q("ما المقصود بالمعجزة؟","أمر خارق للعادة يجريه الله على يد نبي تأييدا له",["مهارة يتعلمها الإنسان","خدعة بصرية","أمر يفعله كل إنسان"],"What is a prophetic miracle?","An extraordinary event Allah brings about through a prophet as support for him",["A learned human skill","An optical illusion","Something everyone can do"]),
+q("ما الفرق بين المعجزة والكرامة؟","المعجزة تكون تأييدا لنبي والكرامة تظهر على يد ولي",["لا فرق مطلقا","المعجزة للملائكة والكرامة للأنبياء","الكرامة تكون من فعل الإنسان استقلالا"],"What is the difference between a miracle and a karamah?","A miracle supports a prophet, while a karamah occurs through a righteous servant",["There is absolutely no difference","Miracles are for angels and karamahs for prophets","A karamah is independently produced by a person"]),
+q("ما المقصود بالقدر؟","علم الله وكتابته ومشيئته وخلقه لما يقع",["علم الإنسان بالمستقبل","وقوع الأحداث بلا علم الله","إجبار الخلق دون حكمة"],"What is divine decree?","Allah's knowledge, writing, will and creation of what occurs",["Human knowledge of the future","Events occurring without Allah's knowledge","Forcing creation without wisdom"]),
+q("ما الفرق بين المشيئة الشرعية والمشيئة الكونية؟","الشرعية تتعلق بما يحبه الله ويرضاه والكونية بما يقع بإرادته",["لا فرق بينهما","الشرعية تقع دائما والكونية لا تقع","الكونية تعني المحبة والرضا دائما"],"What is the difference between legislative and universal will?","Legislative will concerns what Allah loves and approves; universal will concerns what occurs by His will",["There is no difference","Legislative will always occurs and universal will does not","Universal will always means love and approval"]),
+q("هل وقوع المعصية بمشيئة الله يعني أنه يحبها ويرضاها؟","لا، فقد تقع كونيا ولا يحبها الله شرعا",["نعم، كل واقع محبوب","نعم، لأن المعصية طاعة","لا تقع المعصية أبدا"],"Does Allah's will for a sin to occur mean He loves and approves of it?","No, it may occur by universal will while Allah does not approve of it legislatively",["Yes, everything that happens is loved","Yes, sin is obedience","Sin never occurs"]),
+q("ما المقصود بالشفاعة المثبتة؟","الشفاعة التي تكون بإذن الله ورضاه",["الشفاعة دون إذن الله","الشفاعة التي تجبر الله","الشفاعة المستقلة عن مشيئة الله"],"What is affirmed intercession?","Intercession that takes place with Allah's permission and approval",["Intercession without Allah's permission","Intercession that compels Allah","Intercession independent of Allah's will"]),
+q("ما معنى البرزخ؟","الحياة الفاصلة بين الموت والبعث",["الحياة قبل الولادة","الحياة الدنيا","الحياة بعد دخول الجنة فقط"],"What is Barzakh?","The stage between death and resurrection",["Life before birth","Worldly life","Only life after entering Paradise"]),
+q("ما المقصود بالفتنة في القبر؟","اختبار الميت بسؤال الملكين",["محاسبة الناس في الدنيا","سؤال الإنسان عن ماله في السوق","اختبار الملائكة"],"What is the trial in the grave?","The deceased being questioned by the two angels",["People being judged in this world","A person being asked about money in a market","Angels being tested"]),
+q("ما المقصود بالميزان يوم القيامة؟","ميزان حقيقي توزن به الأعمال أو صحائفها أو أصحابها على ما ورد",["ميزان يستخدم في الدنيا","مجرد رمز لا حقيقة له","ميزان لوزن الأموال فقط"],"What is the Scale on the Day of Judgment?","A real scale by which deeds, records or people are weighed as revealed",["A worldly scale","Only a symbol with no reality","A scale for money only"]),
+q("ما أثر الإيمان باليوم الآخر في سلوك المسلم؟","مراقبة الله والاستعداد للحساب والعمل الصالح",["الانشغال بالدنيا دون عمل للآخرة","ترك المسؤولية","اليأس من رحمة الله"],"How does belief in the Last Day affect a Muslim's conduct?","It encourages awareness of Allah, preparation for judgment and good deeds",["Focusing on worldly life only","Abandoning responsibility","Despairing of Allah's mercy"]),
+q("ما المقصود بالنفاق الاعتقادي؟","إظهار الإيمان وإبطان الكفر",["إظهار العمل الصالح","الوقوع في معصية مع بقاء أصل الإيمان","الخطأ في العبادة سهوا"],"What is doctrinal hypocrisy?","Displaying faith while concealing disbelief",["Showing a good deed","Committing a sin while retaining faith","Making an accidental mistake in worship"]),
+q("ما المقصود بالإيمان بالغيب؟","التصديق بما أخبر الله ورسوله به مما لا تدركه الحواس",["تصديق كل حكاية بلا دليل","اتباع الظنون","ترك الأدلة الشرعية"],"What is belief in the unseen?","Believing what Allah and His Messenger revealed that the senses cannot perceive",["Believing every story without evidence","Following assumptions","Ignoring religious evidence"]),
+q("ما المنهج الصحيح عند ورود نص شرعي صحيح في مسائل العقيدة؟","قبوله وفهمه على الوجه اللائق بالله وفق دلالته",["رده لمجرد عدم فهمه","تقديم الظنون عليه","تفسيره بما يخالف دلالته دون دليل"],"What is the proper approach to an authentic text about creed?","Accepting it and understanding it according to its meaning in a manner befitting Allah",["Rejecting it simply because it is not understood","Preferring assumptions over it","Interpreting it contrary to its meaning without evidence"])
+],
 };
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختار لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
@@ -909,7 +977,6 @@ function startGame(id){
   if(!registerStudent()) return;
 
   if(id === "tajweed"){
-
     questions = [
       ...(bank.noon || []),
       ...(bank.meem || []),
@@ -917,19 +984,20 @@ function startGame(id){
       ...(bank.qalqalah || [])
     ];
 
-    } else if(id === "grammar"){
+  } else if(id === "grammar"){
     questions = [
       ...(bank.grammarBeginner || []),
       ...(bank.grammarIntermediate || []),
       ...(bank.grammarAdvanced || [])
     ];
+
   } else if(id === "wordsChallenge"){
     questions = [
       ...(bank.words || []),
       ...(bank.wordsIntermediate || []),
       ...(bank.wordsAdvanced || [])
     ];
-    
+
   } else {
     questions = [...(bank[id] || [])];
   }
