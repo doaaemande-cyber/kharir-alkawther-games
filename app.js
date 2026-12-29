@@ -852,7 +852,7 @@ q("ما أثر الإيمان باليوم الآخر في سلوك المسلم
 q("ما المقصود بالنفاق الاعتقادي؟","إظهار الإيمان وإبطان الكفر",["إظهار العمل الصالح","الوقوع في معصية مع بقاء أصل الإيمان","الخطأ في العبادة سهوا"],"What is doctrinal hypocrisy?","Displaying faith while concealing disbelief",["Showing a good deed","Committing a sin while retaining faith","Making an accidental mistake in worship"]),
 q("ما المقصود بالإيمان بالغيب؟","التصديق بما أخبر الله ورسوله به مما لا تدركه الحواس",["تصديق كل حكاية بلا دليل","اتباع الظنون","ترك الأدلة الشرعية"],"What is belief in the unseen?","Believing what Allah and His Messenger revealed that the senses cannot perceive",["Believing every story without evidence","Following assumptions","Ignoring religious evidence"]),
 q("ما المنهج الصحيح عند ورود نص شرعي صحيح في مسائل العقيدة؟","قبوله وفهمه على الوجه اللائق بالله وفق دلالته",["رده لمجرد عدم فهمه","تقديم الظنون عليه","تفسيره بما يخالف دلالته دون دليل"],"What is the proper approach to an authentic text about creed?","Accepting it and understanding it according to its meaning in a manner befitting Allah",["Rejecting it simply because it is not understood","Preferring assumptions over it","Interpreting it contrary to its meaning without evidence"])
-],
+]
  };
 
 const words = {
