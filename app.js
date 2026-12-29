@@ -880,6 +880,7 @@ q("ماذا يفعل المسلم إذا انتقض وضوؤه وأراد الص
 q("ما المقصود بالنجاسة؟","شيء مستقذر يمنع من صحة الصلاة إذا لم يُعفَ عنه",["كل شيء لونه مختلف","كل طعام مكروه","الماء الطهور"],"What is physical impurity (Najasa)?","An impure substance that affects the validity of prayer if not excused",["Anything with a different color","Any disliked food","Purifying water"]),
 q("ما الواجب عند إصابة الثوب بنجاسة؟","إزالة النجاسة وغسل موضعها",["تركها دون تطهير","تعطير الثوب فقط","تغيير لون الثوب"],"What should be done if impurity gets on clothing?","Remove the impurity and wash the affected area",["Leave it uncleaned","Only perfume the clothing","Change the clothing color"])   
 };
+
 const words = {
   ar:{back:"العودة إلى الأقسام",choose:"اختار لعبة للبدء",question:"السؤال",of:"من",next:"السؤال التالي",finish:"عرض النتيجة",correct:"إجابة صحيحة، أحسنت!",wrong:"إجابة غير صحيحة. الإجابة الصحيحة: ",result:"انتهت اللعبة!",points:"النقاط",played:"الألعاب المكتملة",retry:"العب مرة أخرى",home:"الأقسام الرئيسية"},
   en:{back:"Back to Departments",choose:"Choose a game to begin",question:"Question",of:"of",next:"Next Question",finish:"Show Result",correct:"Correct! Well done!",wrong:"Incorrect. Correct answer: ",result:"Game completed!",points:"Points",played:"Games completed",retry:"Play Again",home:"Departments"}
