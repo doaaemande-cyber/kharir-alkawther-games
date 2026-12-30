@@ -1223,7 +1223,7 @@ q("ما أهمية معرفة تاريخ الرواة؟","التحقق من إم
 q("ما المقصود بالحديث العالي؟","ما قل عدد الوسائط في إسناده إلى النبي صلى الله عليه وسلم أو إلى منتهى الإسناد",["ما كثر عدد الوسائط فيه","ما كان متنه طويلًا","ما كان موضوعه في العقيدة"],"What is a high Hadith chain?","A chain with fewer intermediaries to the Prophet or the chain's endpoint",["One with many intermediaries","One with a long text","One about creed"]),
 q("ما المقصود بالحديث النازل؟","ما كثر عدد الوسائط في إسناده إلى منتهى الإسناد",["ما قل عدد الوسائط فيه","ما كان متنه قصيرًا","ما رواه صحابي واحد فقط"],"What is a low Hadith chain?","A chain with more intermediaries to its endpoint",["One with fewer intermediaries","One with a short text","One narrated by only one Companion"]),
 q("ما الواجب عند دراسة حكم حديث معين؟","الرجوع إلى كلام أهل الاختصاص والنظر في أسانيده وطرقه",["الحكم عليه من جمال ألفاظه","قبوله لمجرد انتشاره","رفضه لمجرد غرابة موضوعه"],"What should be done when studying the grading of a Hadith?","Consult qualified Hadith scholars and examine its chains and routes",["Judge it by the beauty of its wording","Accept it merely because it is popular","Reject it merely because its topic seems unusual"])
-    ]
+]
  };
 
 const words = {
