@@ -1170,7 +1170,14 @@ q("ما حكم المماطلة في سداد الدين مع القدرة؟","�
 q("ما المقصود بالإبراء من الدين؟","إسقاط الدائن حقه في المطالبة بالدين",["زيادة الدين","نقل الدين إلى شخص آخر","بيع الدين بسلعة"],"What is Ibra' (debt remission)?","The creditor waiving their right to claim the debt",["Increasing the debt","Transferring the debt to another person","Selling the debt for goods"]),
 q("ما حكم الصدق في البيع والشراء؟","واجب وهو سبب للبركة",["مكروه","مباح تركه","يقتصر على البيع دون الشراء"],"What is the ruling on honesty in buying and selling?","Obligatory and a cause of blessing",["Disliked","Optional to abandon","Required only when selling, not buying"]),
 q("ما الواجب عند اختلاف طرفي المعاملة في شرط أو ثمن؟","الرجوع إلى الاتفاق والبينات والأحكام الشرعية للفصل في النزاع",["أن يأخذ الأقوى المال","إلغاء جميع الحقوق","أن يغير أحدهما العقد من تلقاء نفسه"],"What should be done when parties disagree over a transaction's condition or price?","Refer to the agreement, evidence, and Islamic rulings to resolve the dispute",["The stronger party takes the money","Cancel all rights","One party changes the contract unilaterally"])
- ]
+ ],
+  hadithTerminology:[
+q("ما المقصود بعلم مصطلح الحديث؟","علم يُعرف به حال السند والمتن من حيث القبول والرد",["علم يختص بتفسير القرآن","علم يختص بأحكام اللغة","علم يختص بتاريخ الخلفاء"],"What is Hadith Terminology?","The science that examines chains and texts of Hadith regarding acceptance and rejection",["The science of Quran interpretation","The science of language rules","The science of caliphs' history"]),
+q("ما المقصود بالسند؟","سلسلة الرواة الذين نقلوا الحديث",["نص الحديث نفسه","عنوان باب الحديث","شرح الحديث"],"What is the Isnad?","The chain of narrators who transmitted the Hadith",["The text of the Hadith itself","The chapter title","The explanation of the Hadith"]),
+q("ما المقصود بالمتن؟","ألفاظ الحديث التي ينتهي إليها السند",["أسماء الرواة","سلسلة الناقلين","كتاب تخريج الحديث"],"What is the Matn?","The wording of the Hadith that follows the chain of narrators",["The narrators' names","The chain of transmitters","A Hadith reference book"]),
+q("من هو الراوي؟","من ينقل الحديث ويؤديه إلى غيره",["من يكتب الشعر","من يشرح النحو","من ينسخ الكتب فقط"],"Who is a narrator?","A person who transmits and conveys Hadith to others",["A poet","A grammar commentator","Someone who only copies books"]),
+q("ما المقصود بتحمل الحديث؟","تلقي الحديث عن الشيوخ بوجه معتبر",["تأليف كتاب في الحديث","شرح ألفاظ الحديث","حفظ أسماء البلدان"],"What is receiving Hadith (Tahammul)?","Receiving Hadith from teachers through a recognized method",["Writing a Hadith book","Explaining Hadith vocabulary","Memorizing place names"])
+    ]
  };
 
 const words = {
