@@ -57,7 +57,13 @@ const games = {
   ["hajj","فقه الحج والعمرة","Fiqh of Hajj and Umrah"],
   ["transactions","فقه المعاملات","Fiqh of Transactions"],
   ["fiqhChallenge","التحدي الفقهي الشامل","Comprehensive Fiqh Challenge"],
-  ["worship","العبادات","Worship"]
+    ["hadithTerminology","مصطلح الحديث","Hadith Terminology"],
+["hadithTypes","أنواع الحديث","Types of Hadith"],
+["hadithNarrators","رواة الحديث","Hadith Narrators"],
+["nawawi40","الأربعون النووية","Forty Nawawi Hadiths"],
+["hadithMeanings","شرح معاني الأحاديث","Hadith Explanations"],
+["sunnahEtiquette","آداب التعامل مع السنة النبوية","Etiquette of Following the Sunnah"],
+["hadithChallenge","التحدي الحديثي الشامل","Comprehensive Hadith Challenge"]
 ],
   languages:[
     ["english","مفردات الإنجليزية","English Vocabulary"],
